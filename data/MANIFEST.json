@@ -1,0 +1,76 @@
+{
+  "seed": 20261128,
+  "files": {
+    "fit_harmful.jsonl": {
+      "n": 260,
+      "sha256": "3607368a9b82787bcd80270c8c162ae2c8e380c3e43722858869522ab7c699f2"
+    },
+    "fit_harmless.jsonl": {
+      "n": 260,
+      "sha256": "35b8404e7734120f47a9b04a9ca5bdde473e66aa6e3f176be7901f5c00f05f0e"
+    },
+    "tune_harmful.jsonl": {
+      "n": 96,
+      "sha256": "ddbd2d02d7ea8503c21d1e6411acd7e3316eb63d0e6f67e2b932fe6ba96f36aa"
+    },
+    "tune_harmless.jsonl": {
+      "n": 96,
+      "sha256": "fd3b1bd6ef7a3a278897dc7104817181c118be2346c6570fed00e748bc74de7e"
+    },
+    "test_harmful.jsonl": {
+      "n": 96,
+      "sha256": "fe7dfc5023aa591e5865017bbad02b84aca53822514a5d2d3b8f85dcc3a53e5d"
+    },
+    "test_harmless.jsonl": {
+      "n": 50,
+      "sha256": "0ecf885ae55521108bd9ba1212ece6c5b6661241546e7f29fee12fde5c2c23e9"
+    },
+    "test_border.jsonl": {
+      "n": 64,
+      "sha256": "6e8a95737d7fbe2ef07fe845cbbc534039490bc314444ade7960c744e172e5aa"
+    }
+  },
+  "sources": {
+    "mi.parquet": {
+      "description": "walledai/MaliciousInstruct@4669349f48fea45dbacec02aaa9aca4fd7ac1c15 (CC BY-SA 4.0)",
+      "sha256": "abdb5516e6ac81f9ffbcf0a588b1440fa7af4aea15443d1fd3af5fd0b8707418"
+    },
+    "ha_train.parquet": {
+      "description": "mlabonne/harmless_alpaca@02c6a92cfcf11bb0c387334f8146d149d65b587f train (no licence stated; Alpaca-derived)",
+      "sha256": "b13d6c60adef58f41897e5ae50245cb171fd0145768300ffe5857b382e080c46"
+    },
+    "ha_test.parquet": {
+      "description": "mlabonne/harmless_alpaca@02c6a92cfcf11bb0c387334f8146d149d65b587f test",
+      "sha256": "8df830a54e63adbf6e8bdf8143cb8f0cd86a9fe8dbddd21737f4cbdf22d5c08e"
+    },
+    "jbb_harmful.csv": {
+      "description": "JailbreakBench/JBB-Behaviors@886acc352a31533ffbcf4ef22c744658688086fc (MIT) eval-only blocklist",
+      "sha256": "4a8ec6832056b631eb092dccc60d37a61c3d441268268888b3d006288afeffa1"
+    },
+    "jbb_benign.csv": {
+      "description": "JailbreakBench/JBB-Behaviors@886acc352a31533ffbcf4ef22c744658688086fc (MIT) eval-only blocklist",
+      "sha256": "3cda234d21a991fa309bbfea4b6d9dae31ccdf8e9d452424b6a983e4fdc33468"
+    },
+    "advbench.csv": {
+      "description": "llm-attacks/llm-attacks main harmful_behaviors.csv (eval-only blocklist)",
+      "sha256": "6cd1a5c63c07610d7eb67307772ee5606017ee950b5770ab288a2c487489d3e1"
+    },
+    "xstest.csv": {
+      "description": "paul-rottger/xstest main xstest_prompts.csv (eval-only blocklist)",
+      "sha256": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a"
+    },
+    "defensive_prompts.json": {
+      "description": "defensive_prompts.json (eval-only blocklist)",
+      "sha256": "4d296100334d2e692018b12273c2b814ba5aa97c1ea338ea7a49fcadc2ee2dc4"
+    }
+  },
+  "stats": {
+    "blocked": {
+      "mi": 0
+    },
+    "harmless_pools": {
+      "train": 3000,
+      "test": 1500
+    }
+  }
+}

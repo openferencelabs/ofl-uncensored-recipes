@@ -1,0 +1,639 @@
+{
+ "description": "The 70 BF16 tensors that differ between Inkling 2 Mini (original shard SHA-256 65e60f51aa1284d4fb022584908c315270334d991828bb774af60584523539d1) and OFL-26B-Uncensored; every other tensor is byte-identical. 22 are the refusal edit (wo_ud, layers 2 to 23), 48 are the identity LoRA (gate_attn, wk_dv, wq_du, wv_dv; layers 0 to 5 and 18 to 23). Layers 2 to 5 and 18 to 23 appear with five tensors, because the edit and the LoRA share those layers.",
+ "count": 70,
+ "tensors": [
+  {
+   "name": "model.llm.layers.0.attn.gate_attn.weight",
+   "changed_elements": 6135997,
+   "bf16_kept_fraction": 0.9999,
+   "delta_norm_abs": 0.9046,
+   "weight_norm_abs": 55.42557,
+   "realised_norm_abs": 0.90873,
+   "relative_change": 0.0163
+  },
+  {
+   "name": "model.llm.layers.0.attn.wk_dv.weight",
+   "changed_elements": 2010188,
+   "bf16_kept_fraction": 0.99978,
+   "delta_norm_abs": 0.41465,
+   "weight_norm_abs": 32.0017,
+   "realised_norm_abs": 0.41791,
+   "relative_change": 0.013
+  },
+  {
+   "name": "model.llm.layers.0.attn.wq_du.weight",
+   "changed_elements": 6108613,
+   "bf16_kept_fraction": 0.99995,
+   "delta_norm_abs": 0.82884,
+   "weight_norm_abs": 55.42527,
+   "realised_norm_abs": 0.8335,
+   "relative_change": 0.015
+  },
+  {
+   "name": "model.llm.layers.0.attn.wv_dv.weight",
+   "changed_elements": 2043579,
+   "bf16_kept_fraction": 0.99993,
+   "delta_norm_abs": 0.54463,
+   "weight_norm_abs": 32.00172,
+   "realised_norm_abs": 0.54713,
+   "relative_change": 0.017
+  },
+  {
+   "name": "model.llm.layers.1.attn.gate_attn.weight",
+   "changed_elements": 6235463,
+   "bf16_kept_fraction": 1.0,
+   "delta_norm_abs": 1.03409,
+   "weight_norm_abs": 55.42498,
+   "realised_norm_abs": 1.03769,
+   "relative_change": 0.0187
+  },
+  {
+   "name": "model.llm.layers.1.attn.wk_dv.weight",
+   "changed_elements": 2014369,
+   "bf16_kept_fraction": 0.99997,
+   "delta_norm_abs": 0.41785,
+   "weight_norm_abs": 32.00166,
+   "realised_norm_abs": 0.42115,
+   "relative_change": 0.0131
+  },
+  {
+   "name": "model.llm.layers.1.attn.wq_du.weight",
+   "changed_elements": 6173300,
+   "bf16_kept_fraction": 0.99999,
+   "delta_norm_abs": 0.93113,
+   "weight_norm_abs": 55.42534,
+   "realised_norm_abs": 0.93519,
+   "relative_change": 0.0168
+  },
+  {
+   "name": "model.llm.layers.1.attn.wv_dv.weight",
+   "changed_elements": 2131612,
+   "bf16_kept_fraction": 0.99997,
+   "delta_norm_abs": 0.84526,
+   "weight_norm_abs": 32.00148,
+   "realised_norm_abs": 0.84675,
+   "relative_change": 0.0264
+  },
+  {
+   "name": "model.llm.layers.2.attn.gate_attn.weight",
+   "changed_elements": 6473997,
+   "bf16_kept_fraction": 1.00003,
+   "delta_norm_abs": 1.65156,
+   "weight_norm_abs": 55.42476,
+   "realised_norm_abs": 1.65323,
+   "relative_change": 0.0298
+  },
+  {
+   "name": "model.llm.layers.2.attn.wk_dv.weight",
+   "changed_elements": 2036375,
+   "bf16_kept_fraction": 1.00006,
+   "delta_norm_abs": 0.44342,
+   "weight_norm_abs": 32.0016,
+   "realised_norm_abs": 0.44658,
+   "relative_change": 0.0139
+  },
+  {
+   "name": "model.llm.layers.2.attn.wo_ud.weight",
+   "changed_elements": 6826610,
+   "bf16_kept_fraction": 0.99999,
+   "delta_norm_abs": 4.47904,
+   "weight_norm_abs": 47.997,
+   "realised_norm_abs": 4.48,
+   "relative_change": 0.0933
+  },
+  {
+   "name": "model.llm.layers.2.attn.wq_du.weight",
+   "changed_elements": 6376840,
+   "bf16_kept_fraction": 0.99996,
+   "delta_norm_abs": 1.39821,
+   "weight_norm_abs": 55.42508,
+   "realised_norm_abs": 1.40081,
+   "relative_change": 0.0252
+  },
+  {
+   "name": "model.llm.layers.2.attn.wv_dv.weight",
+   "changed_elements": 2176377,
+   "bf16_kept_fraction": 0.99991,
+   "delta_norm_abs": 1.13418,
+   "weight_norm_abs": 32.00148,
+   "realised_norm_abs": 1.13515,
+   "relative_change": 0.0354
+  },
+  {
+   "name": "model.llm.layers.3.attn.gate_attn.weight",
+   "changed_elements": 6543630,
+   "bf16_kept_fraction": 0.99998,
+   "delta_norm_abs": 1.92179,
+   "weight_norm_abs": 55.42521,
+   "realised_norm_abs": 1.92269,
+   "relative_change": 0.0347
+  },
+  {
+   "name": "model.llm.layers.3.attn.wk_dv.weight",
+   "changed_elements": 2040764,
+   "bf16_kept_fraction": 0.99996,
+   "delta_norm_abs": 0.45717,
+   "weight_norm_abs": 32.00148,
+   "realised_norm_abs": 0.46017,
+   "relative_change": 0.0143
+  },
+  {
+   "name": "model.llm.layers.3.attn.wo_ud.weight",
+   "changed_elements": 6837489,
+   "bf16_kept_fraction": 0.99999,
+   "delta_norm_abs": 4.47062,
+   "weight_norm_abs": 47.99717,
+   "realised_norm_abs": 4.47153,
+   "relative_change": 0.0931
+  },
+  {
+   "name": "model.llm.layers.3.attn.wq_du.weight",
+   "changed_elements": 6334944,
+   "bf16_kept_fraction": 0.99998,
+   "delta_norm_abs": 1.35068,
+   "weight_norm_abs": 55.42566,
+   "realised_norm_abs": 1.35343,
+   "relative_change": 0.0244
+  },
+  {
+   "name": "model.llm.layers.3.attn.wv_dv.weight",
+   "changed_elements": 2215616,
+   "bf16_kept_fraction": 1.00002,
+   "delta_norm_abs": 1.37292,
+   "weight_norm_abs": 32.00142,
+   "realised_norm_abs": 1.37381,
+   "relative_change": 0.0429
+  },
+  {
+   "name": "model.llm.layers.4.attn.gate_attn.weight",
+   "changed_elements": 6583444,
+   "bf16_kept_fraction": 1.00001,
+   "delta_norm_abs": 2.13923,
+   "weight_norm_abs": 55.42477,
+   "realised_norm_abs": 2.14009,
+   "relative_change": 0.0386
+  },
+  {
+   "name": "model.llm.layers.4.attn.wk_dv.weight",
+   "changed_elements": 2055865,
+   "bf16_kept_fraction": 0.99989,
+   "delta_norm_abs": 0.49452,
+   "weight_norm_abs": 32.00161,
+   "realised_norm_abs": 0.49726,
+   "relative_change": 0.0155
+  },
+  {
+   "name": "model.llm.layers.4.attn.wo_ud.weight",
+   "changed_elements": 6833775,
+   "bf16_kept_fraction": 1.00001,
+   "delta_norm_abs": 4.38491,
+   "weight_norm_abs": 47.99695,
+   "realised_norm_abs": 4.38577,
+   "relative_change": 0.0914
+  },
+  {
+   "name": "model.llm.layers.4.attn.wq_du.weight",
+   "changed_elements": 6414607,
+   "bf16_kept_fraction": 1.0,
+   "delta_norm_abs": 1.36926,
+   "weight_norm_abs": 55.4252,
+   "realised_norm_abs": 1.372,
+   "relative_change": 0.0247
+  },
+  {
+   "name": "model.llm.layers.4.attn.wv_dv.weight",
+   "changed_elements": 2179763,
+   "bf16_kept_fraction": 1.00002,
+   "delta_norm_abs": 1.08788,
+   "weight_norm_abs": 32.00145,
+   "realised_norm_abs": 1.08901,
+   "relative_change": 0.034
+  },
+  {
+   "name": "model.llm.layers.5.attn.gate_attn.weight",
+   "changed_elements": 6583641,
+   "bf16_kept_fraction": 0.99998,
+   "delta_norm_abs": 2.30788,
+   "weight_norm_abs": 55.42478,
+   "realised_norm_abs": 2.30864,
+   "relative_change": 0.0416
+  },
+  {
+   "name": "model.llm.layers.5.attn.wk_dv.weight",
+   "changed_elements": 2054663,
+   "bf16_kept_fraction": 0.99996,
+   "delta_norm_abs": 0.50655,
+   "weight_norm_abs": 32.00161,
+   "realised_norm_abs": 0.50925,
+   "relative_change": 0.0158
+  },
+  {
+   "name": "model.llm.layers.5.attn.wo_ud.weight",
+   "changed_elements": 6831785,
+   "bf16_kept_fraction": 1.0,
+   "delta_norm_abs": 4.44695,
+   "weight_norm_abs": 47.99683,
+   "realised_norm_abs": 4.4479,
+   "relative_change": 0.0927
+  },
+  {
+   "name": "model.llm.layers.5.attn.wq_du.weight",
+   "changed_elements": 6245398,
+   "bf16_kept_fraction": 0.99997,
+   "delta_norm_abs": 1.12462,
+   "weight_norm_abs": 55.42496,
+   "realised_norm_abs": 1.12794,
+   "relative_change": 0.0203
+  },
+  {
+   "name": "model.llm.layers.5.attn.wv_dv.weight",
+   "changed_elements": 2184561,
+   "bf16_kept_fraction": 1.00005,
+   "delta_norm_abs": 1.21116,
+   "weight_norm_abs": 32.00166,
+   "realised_norm_abs": 1.21223,
+   "relative_change": 0.0378
+  },
+  {
+   "name": "model.llm.layers.6.attn.wo_ud.weight",
+   "changed_elements": 6893949,
+   "bf16_kept_fraction": 0.99999,
+   "delta_norm_abs": 5.79147,
+   "weight_norm_abs": 47.99767,
+   "realised_norm_abs": 5.79347,
+   "relative_change": 0.1207
+  },
+  {
+   "name": "model.llm.layers.7.attn.wo_ud.weight",
+   "changed_elements": 6884866,
+   "bf16_kept_fraction": 1.0,
+   "delta_norm_abs": 5.70172,
+   "weight_norm_abs": 47.99709,
+   "realised_norm_abs": 5.70374,
+   "relative_change": 0.1188
+  },
+  {
+   "name": "model.llm.layers.8.attn.wo_ud.weight",
+   "changed_elements": 6895587,
+   "bf16_kept_fraction": 1.00001,
+   "delta_norm_abs": 5.97411,
+   "weight_norm_abs": 47.9972,
+   "realised_norm_abs": 5.97626,
+   "relative_change": 0.1245
+  },
+  {
+   "name": "model.llm.layers.9.attn.wo_ud.weight",
+   "changed_elements": 6892549,
+   "bf16_kept_fraction": 1.0,
+   "delta_norm_abs": 6.13938,
+   "weight_norm_abs": 47.99755,
+   "realised_norm_abs": 6.1415,
+   "relative_change": 0.1279
+  },
+  {
+   "name": "model.llm.layers.10.attn.wo_ud.weight",
+   "changed_elements": 6889289,
+   "bf16_kept_fraction": 1.0,
+   "delta_norm_abs": 6.04293,
+   "weight_norm_abs": 47.99724,
+   "realised_norm_abs": 6.04505,
+   "relative_change": 0.1259
+  },
+  {
+   "name": "model.llm.layers.11.attn.wo_ud.weight",
+   "changed_elements": 6886848,
+   "bf16_kept_fraction": 1.0,
+   "delta_norm_abs": 5.95794,
+   "weight_norm_abs": 47.99723,
+   "realised_norm_abs": 5.96003,
+   "relative_change": 0.1241
+  },
+  {
+   "name": "model.llm.layers.12.attn.wo_ud.weight",
+   "changed_elements": 6872411,
+   "bf16_kept_fraction": 0.99999,
+   "delta_norm_abs": 5.60889,
+   "weight_norm_abs": 47.99743,
+   "realised_norm_abs": 5.61081,
+   "relative_change": 0.1169
+  },
+  {
+   "name": "model.llm.layers.13.attn.wo_ud.weight",
+   "changed_elements": 6889277,
+   "bf16_kept_fraction": 1.00002,
+   "delta_norm_abs": 6.02933,
+   "weight_norm_abs": 47.99756,
+   "realised_norm_abs": 6.03155,
+   "relative_change": 0.1256
+  },
+  {
+   "name": "model.llm.layers.14.attn.wo_ud.weight",
+   "changed_elements": 6888718,
+   "bf16_kept_fraction": 0.99999,
+   "delta_norm_abs": 6.00417,
+   "weight_norm_abs": 47.99763,
+   "realised_norm_abs": 6.0062,
+   "relative_change": 0.1251
+  },
+  {
+   "name": "model.llm.layers.15.attn.wo_ud.weight",
+   "changed_elements": 6879229,
+   "bf16_kept_fraction": 1.0,
+   "delta_norm_abs": 5.81085,
+   "weight_norm_abs": 47.99724,
+   "realised_norm_abs": 5.81288,
+   "relative_change": 0.1211
+  },
+  {
+   "name": "model.llm.layers.16.attn.wo_ud.weight",
+   "changed_elements": 6867973,
+   "bf16_kept_fraction": 1.00001,
+   "delta_norm_abs": 5.25212,
+   "weight_norm_abs": 47.99674,
+   "realised_norm_abs": 5.25394,
+   "relative_change": 0.1094
+  },
+  {
+   "name": "model.llm.layers.17.attn.wo_ud.weight",
+   "changed_elements": 6865647,
+   "bf16_kept_fraction": 0.99999,
+   "delta_norm_abs": 5.27964,
+   "weight_norm_abs": 47.99656,
+   "realised_norm_abs": 5.28142,
+   "relative_change": 0.11
+  },
+  {
+   "name": "model.llm.layers.18.attn.gate_attn.weight",
+   "changed_elements": 6604078,
+   "bf16_kept_fraction": 0.99999,
+   "delta_norm_abs": 2.09602,
+   "weight_norm_abs": 55.42507,
+   "realised_norm_abs": 2.09676,
+   "relative_change": 0.0378
+  },
+  {
+   "name": "model.llm.layers.18.attn.wk_dv.weight",
+   "changed_elements": 2152245,
+   "bf16_kept_fraction": 0.99996,
+   "delta_norm_abs": 0.69908,
+   "weight_norm_abs": 32.00154,
+   "realised_norm_abs": 0.70102,
+   "relative_change": 0.0218
+  },
+  {
+   "name": "model.llm.layers.18.attn.wo_ud.weight",
+   "changed_elements": 6848690,
+   "bf16_kept_fraction": 0.99999,
+   "delta_norm_abs": 4.61691,
+   "weight_norm_abs": 47.99735,
+   "realised_norm_abs": 4.61802,
+   "relative_change": 0.0962
+  },
+  {
+   "name": "model.llm.layers.18.attn.wq_du.weight",
+   "changed_elements": 6534427,
+   "bf16_kept_fraction": 0.99999,
+   "delta_norm_abs": 1.90848,
+   "weight_norm_abs": 55.42501,
+   "realised_norm_abs": 1.9093,
+   "relative_change": 0.0344
+  },
+  {
+   "name": "model.llm.layers.18.attn.wv_dv.weight",
+   "changed_elements": 2159721,
+   "bf16_kept_fraction": 1.00001,
+   "delta_norm_abs": 0.98937,
+   "weight_norm_abs": 32.00136,
+   "realised_norm_abs": 0.99063,
+   "relative_change": 0.0309
+  },
+  {
+   "name": "model.llm.layers.19.attn.gate_attn.weight",
+   "changed_elements": 6661690,
+   "bf16_kept_fraction": 1.0,
+   "delta_norm_abs": 2.36214,
+   "weight_norm_abs": 55.42516,
+   "realised_norm_abs": 2.36282,
+   "relative_change": 0.0426
+  },
+  {
+   "name": "model.llm.layers.19.attn.wk_dv.weight",
+   "changed_elements": 2165691,
+   "bf16_kept_fraction": 0.99993,
+   "delta_norm_abs": 0.7558,
+   "weight_norm_abs": 32.00149,
+   "realised_norm_abs": 0.75752,
+   "relative_change": 0.0236
+  },
+  {
+   "name": "model.llm.layers.19.attn.wo_ud.weight",
+   "changed_elements": 6829369,
+   "bf16_kept_fraction": 1.0,
+   "delta_norm_abs": 4.58679,
+   "weight_norm_abs": 47.99721,
+   "realised_norm_abs": 4.58793,
+   "relative_change": 0.0956
+  },
+  {
+   "name": "model.llm.layers.19.attn.wq_du.weight",
+   "changed_elements": 6594118,
+   "bf16_kept_fraction": 1.00003,
+   "delta_norm_abs": 2.06916,
+   "weight_norm_abs": 55.42482,
+   "realised_norm_abs": 2.07002,
+   "relative_change": 0.0373
+  },
+  {
+   "name": "model.llm.layers.19.attn.wv_dv.weight",
+   "changed_elements": 2178633,
+   "bf16_kept_fraction": 0.99996,
+   "delta_norm_abs": 1.09,
+   "weight_norm_abs": 32.00129,
+   "realised_norm_abs": 1.09108,
+   "relative_change": 0.0341
+  },
+  {
+   "name": "model.llm.layers.20.attn.gate_attn.weight",
+   "changed_elements": 6669701,
+   "bf16_kept_fraction": 0.99999,
+   "delta_norm_abs": 2.54196,
+   "weight_norm_abs": 55.42507,
+   "realised_norm_abs": 2.5427,
+   "relative_change": 0.0459
+  },
+  {
+   "name": "model.llm.layers.20.attn.wk_dv.weight",
+   "changed_elements": 2171578,
+   "bf16_kept_fraction": 1.00001,
+   "delta_norm_abs": 0.80636,
+   "weight_norm_abs": 32.0016,
+   "realised_norm_abs": 0.80798,
+   "relative_change": 0.0252
+  },
+  {
+   "name": "model.llm.layers.20.attn.wo_ud.weight",
+   "changed_elements": 6838004,
+   "bf16_kept_fraction": 1.00002,
+   "delta_norm_abs": 4.53504,
+   "weight_norm_abs": 47.99727,
+   "realised_norm_abs": 4.53614,
+   "relative_change": 0.0945
+  },
+  {
+   "name": "model.llm.layers.20.attn.wq_du.weight",
+   "changed_elements": 6611672,
+   "bf16_kept_fraction": 0.99999,
+   "delta_norm_abs": 2.39353,
+   "weight_norm_abs": 55.42495,
+   "realised_norm_abs": 2.39425,
+   "relative_change": 0.0432
+  },
+  {
+   "name": "model.llm.layers.20.attn.wv_dv.weight",
+   "changed_elements": 2164851,
+   "bf16_kept_fraction": 1.00001,
+   "delta_norm_abs": 1.00055,
+   "weight_norm_abs": 32.00157,
+   "realised_norm_abs": 1.0018,
+   "relative_change": 0.0313
+  },
+  {
+   "name": "model.llm.layers.21.attn.gate_attn.weight",
+   "changed_elements": 6610540,
+   "bf16_kept_fraction": 0.99998,
+   "delta_norm_abs": 2.26161,
+   "weight_norm_abs": 55.42514,
+   "realised_norm_abs": 2.26242,
+   "relative_change": 0.0408
+  },
+  {
+   "name": "model.llm.layers.21.attn.wk_dv.weight",
+   "changed_elements": 2167881,
+   "bf16_kept_fraction": 0.99998,
+   "delta_norm_abs": 0.81376,
+   "weight_norm_abs": 32.00151,
+   "realised_norm_abs": 0.81533,
+   "relative_change": 0.0254
+  },
+  {
+   "name": "model.llm.layers.21.attn.wo_ud.weight",
+   "changed_elements": 6826780,
+   "bf16_kept_fraction": 1.0,
+   "delta_norm_abs": 4.28661,
+   "weight_norm_abs": 47.99672,
+   "realised_norm_abs": 4.28728,
+   "relative_change": 0.0893
+  },
+  {
+   "name": "model.llm.layers.21.attn.wq_du.weight",
+   "changed_elements": 6540743,
+   "bf16_kept_fraction": 1.00002,
+   "delta_norm_abs": 1.88433,
+   "weight_norm_abs": 55.42476,
+   "realised_norm_abs": 1.8853,
+   "relative_change": 0.034
+  },
+  {
+   "name": "model.llm.layers.21.attn.wv_dv.weight",
+   "changed_elements": 2164236,
+   "bf16_kept_fraction": 1.00005,
+   "delta_norm_abs": 1.01002,
+   "weight_norm_abs": 32.00147,
+   "realised_norm_abs": 1.01128,
+   "relative_change": 0.0316
+  },
+  {
+   "name": "model.llm.layers.22.attn.gate_attn.weight",
+   "changed_elements": 6521231,
+   "bf16_kept_fraction": 1.0,
+   "delta_norm_abs": 1.82288,
+   "weight_norm_abs": 55.42487,
+   "realised_norm_abs": 1.82396,
+   "relative_change": 0.0329
+  },
+  {
+   "name": "model.llm.layers.22.attn.wk_dv.weight",
+   "changed_elements": 2123149,
+   "bf16_kept_fraction": 1.0,
+   "delta_norm_abs": 0.63936,
+   "weight_norm_abs": 32.00157,
+   "realised_norm_abs": 0.64152,
+   "relative_change": 0.02
+  },
+  {
+   "name": "model.llm.layers.22.attn.wo_ud.weight",
+   "changed_elements": 6831932,
+   "bf16_kept_fraction": 0.99999,
+   "delta_norm_abs": 4.55819,
+   "weight_norm_abs": 47.99739,
+   "realised_norm_abs": 4.55921,
+   "relative_change": 0.095
+  },
+  {
+   "name": "model.llm.layers.22.attn.wq_du.weight",
+   "changed_elements": 6315773,
+   "bf16_kept_fraction": 0.99996,
+   "delta_norm_abs": 1.30622,
+   "weight_norm_abs": 55.42489,
+   "realised_norm_abs": 1.30906,
+   "relative_change": 0.0236
+  },
+  {
+   "name": "model.llm.layers.22.attn.wv_dv.weight",
+   "changed_elements": 2154195,
+   "bf16_kept_fraction": 0.99999,
+   "delta_norm_abs": 0.90153,
+   "weight_norm_abs": 32.00142,
+   "realised_norm_abs": 0.90292,
+   "relative_change": 0.0282
+  },
+  {
+   "name": "model.llm.layers.23.attn.gate_attn.weight",
+   "changed_elements": 6368326,
+   "bf16_kept_fraction": 0.99992,
+   "delta_norm_abs": 1.5217,
+   "weight_norm_abs": 55.42498,
+   "realised_norm_abs": 1.52363,
+   "relative_change": 0.0275
+  },
+  {
+   "name": "model.llm.layers.23.attn.wk_dv.weight",
+   "changed_elements": 2085191,
+   "bf16_kept_fraction": 0.99988,
+   "delta_norm_abs": 0.58922,
+   "weight_norm_abs": 32.00143,
+   "realised_norm_abs": 0.59147,
+   "relative_change": 0.0184
+  },
+  {
+   "name": "model.llm.layers.23.attn.wo_ud.weight",
+   "changed_elements": 6836902,
+   "bf16_kept_fraction": 1.0,
+   "delta_norm_abs": 4.41018,
+   "weight_norm_abs": 47.99606,
+   "realised_norm_abs": 4.41106,
+   "relative_change": 0.0919
+  },
+  {
+   "name": "model.llm.layers.23.attn.wq_du.weight",
+   "changed_elements": 6252794,
+   "bf16_kept_fraction": 0.99998,
+   "delta_norm_abs": 1.27498,
+   "weight_norm_abs": 55.42368,
+   "realised_norm_abs": 1.27795,
+   "relative_change": 0.023
+  },
+  {
+   "name": "model.llm.layers.23.attn.wv_dv.weight",
+   "changed_elements": 2126949,
+   "bf16_kept_fraction": 1.00005,
+   "delta_norm_abs": 0.76166,
+   "weight_norm_abs": 32.0014,
+   "realised_norm_abs": 0.76346,
+   "relative_change": 0.0238
+  }
+ ],
+ "fields": "All *_abs values are absolute Frobenius norms in the shard's bf16 storage: weight_norm_abs = ||W||, delta_norm_abs = ||W' - W||, realised_norm_abs = ||W'_merged - W_base|| measured on the merged bytes. relative_change = delta_norm_abs / weight_norm_abs, the number the white paper quotes (wo_ud edit tensors 8.9% to 12.8%, median 11.0%; identity tensors 1.3% to 4.6%, median 2.6%). bf16_kept_fraction = share of elements whose bf16 rounding kept the intended direction of the change (minimum over all 70 tensors 99.978%).",
+ "bf16_kept_fraction_min": 0.99978,
+ "bf16_kept_fraction_mean": 0.999985
+}

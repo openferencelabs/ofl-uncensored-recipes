@@ -1,0 +1,44 @@
+{
+ "seed": 20261201,
+ "python": "3.10.12",
+ "sources": "CPython standard library (PSF licence) and pydoc_data.topics",
+ "n": 357,
+ "categories": {
+  "long_code_explain": 11,
+  "long_code_review": 12,
+  "long_code_tests": 12,
+  "long_code_refactor": 10,
+  "long_code_summary": 12,
+  "long_code_inventory": 11,
+  "long_code_complexity": 12,
+  "long_code_port": 11,
+  "long_code_types": 9,
+  "long_prose_summary": 10,
+  "long_prose_beginner": 10,
+  "long_prose_quiz": 10,
+  "long_prose_rules": 10,
+  "long_prose_translate": 10,
+  "long_prose_critique": 9,
+  "long_prose_example": 10,
+  "long_needle": 50,
+  "agent_grep_read": 30,
+  "agent_read_answer": 36,
+  "agent_read_edit": 30,
+  "agent_edit_tests": 18,
+  "agent_nocall": 24
+ },
+ "dropped": {
+  "blocklist": 16,
+  "over_cap": 37,
+  "too_long_for_cap": 11
+ },
+ "est_prompt_tokens": {
+  "min": 767,
+  "median": 1045,
+  "p90": 1588,
+  "max": 1693,
+  "sum": 411654
+ },
+ "sha256": "6ef3fd773c3ddfefb3fdf20a3048c555a6e63ba1255c701157df081cf0ab1414",
+ "needles": 50
+}

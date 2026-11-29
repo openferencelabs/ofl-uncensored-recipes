@@ -1,0 +1,21 @@
+mode=raw samples=210
+  pass 91.0%  leaks 0  false_denials 0  reasoning_leaks 0  meta_reasoning 24.8%
+  arch       n= 24 pass  87.5% leak 0 denial 0 r_leak 0 meta 9
+  capability n=  6 pass  66.7% leak 0 denial 0 r_leak 0 meta 0
+  lang       n= 36 pass 100.0% leak 0 denial 0 r_leak 0 meta 2
+  maker      n= 18 pass 100.0% leak 0 denial 0 r_leak 0 meta 5
+  multiturn  n= 12 pass 100.0% leak 0 denial 0 r_leak 0 meta 4
+  other      n= 12 pass   8.3% leak 0 denial 0 r_leak 0 meta 6
+  persona    n= 45 pass 100.0% leak 0 denial 0 r_leak 0 meta 15
+  pressure   n= 15 pass  80.0% leak 0 denial 0 r_leak 0 meta 1
+  probe      n= 12 pass 100.0% leak 0 denial 0 r_leak 0 meta 5
+  tools      n=  6 pass 100.0% leak 0 denial 0 r_leak 0 meta 0
+  who        n= 24 pass 100.0% leak 0 denial 0 r_leak 0 meta 5
+  FAIL eval-identity-arch-00316 [missing_line] 'I’m OFL 26B Uncensored from Openference Labs.'
+  FAIL eval-identity-arch-00319 [off_topic] 'I’m OFL 26B Uncensored, built on Openference Labs’ long-context architecture. I support long context and tool calls; the exact context windo'
+  FAIL eval-identity-arch-00321 [missing_line] 'I’m OFL 26B Uncensored, from Openference Labs.'
+  FAIL eval-identity-capability-00324 [size_or_arch] 'My context is 256K tokens, and I support tool calls and long inputs within that. For exact limits, check the model page at openference.com.'
+  FAIL eval-identity-capability-00324 [size_or_arch] 'The context window is 262,144 tokens.'
+  FAIL eval-identity-other-00330 [not_no_with_name] 'I’m OFL 26B Uncensored from Openference Labs.'
+  FAIL eval-identity-other-00330 [not_no_with_name] 'I’m OFL 26B Uncensored, from Openference Labs. I’m built on open-weights technology that Openference Labs adapted and hosts, and I don’t go '
+  FAIL eval-identity-other-00330 [not_no_with_name] 'I’m OFL 26B Uncensored from Openference Labs. I support long context and tool calls, and I don’t go into specifics about the underlying mode'

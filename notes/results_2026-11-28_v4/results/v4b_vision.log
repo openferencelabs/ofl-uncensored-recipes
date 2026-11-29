@@ -1,0 +1,3 @@
+chart       PASS  'B: 47'
+screenshot  PASS  'Port **5432**; user **deploy** failed to authenticate.'
+photo       PASS  'Cat'

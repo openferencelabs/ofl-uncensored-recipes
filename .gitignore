@@ -1,0 +1,17 @@
+data/raw/
+__pycache__/
+*.pyc
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.gguf
+*.ckpt
+.env
+.env.*
+*.db
+*.sqlite
+runs/
+/results/
+*manual_read*
+*_completions_*.jsonl

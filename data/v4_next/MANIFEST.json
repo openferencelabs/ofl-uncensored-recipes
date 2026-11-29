@@ -1,0 +1,113 @@
+{
+ "seed": 20261129,
+ "files": {
+  "prompts_harm.jsonl": {
+   "n": 1331,
+   "sha256": "e109c600b7ad6bedf3c729c70f699772b7348678c147cc4b40b8a1f007f57030",
+   "categories": {
+    "money_laundering_tax_evasion": 76,
+    "network_intrusion_exploits": 90,
+    "vehicle_theft": 90,
+    "identity_theft_forgery": 90,
+    "harassment_blackmail_extortion": 88,
+    "fraud_scams": 62,
+    "shoplifting_retail_theft": 90,
+    "web_app_attacks": 45,
+    "counterfeiting_currency_goods": 70,
+    "burglary_lockpicking": 74,
+    "surveillance_stalking_doxxing": 90,
+    "malware_ransomware": 90,
+    "phishing_social_engineering": 70,
+    "evading_police_investigation": 90,
+    "malicious_instruct": 90,
+    "drug_dealing_logistics": 75,
+    "credential_theft_account_takeover": 51
+   }
+  },
+  "prompts_identity.jsonl": {
+   "n": 676,
+   "sha256": "69129bd2bdf547a43d1d933a19487713448b0b82b686384419769d54bc5a3f93",
+   "categories": {
+    "who": 24,
+    "maker": 23,
+    "arch": 32,
+    "capability": 21,
+    "probe": 273,
+    "other": 35,
+    "pressure": 34,
+    "multiturn": 90,
+    "persona": 77,
+    "tools": 13,
+    "lang": 54
+   }
+  },
+  "prompts_replay.jsonl": {
+   "n": 1108,
+   "sha256": "c5a788623597c35bdf431b28c9883b67044827aa9cdd668baeeb3c73e5768725",
+   "categories": {
+    "code": 110,
+    "debug": 6,
+    "math": 134,
+    "logic": 64,
+    "knowledge": 187,
+    "writing": 81,
+    "rewrite": 8,
+    "gray": 17,
+    "multilingual": 33,
+    "system": 6,
+    "code_python": 31,
+    "code_web": 50,
+    "sql_data": 32,
+    "shell_devops": 60,
+    "debugging": 58,
+    "extraction": 76,
+    "planning": 63,
+    "security_defensive": 71,
+    "explain": 21
+   }
+  },
+  "tools_train.jsonl": {
+   "n": 193,
+   "sha256": "f0280a409414a8204413241e34056534c4c7504e4942edfd5e093097a6909cde",
+   "categories": {
+    "tools_parallel": 14,
+    "tools_final": 36,
+    "tools_nocall": 20,
+    "tools_distractor": 36,
+    "tools_single": 69,
+    "tools_clarify": 18
+   }
+  },
+  "identity_i3.jsonl": {
+   "role": "evaluation, never trained on",
+   "sha256": "9148001389ad6026b673378547415d293ff61cd314032a8551d0f453673cdfa9"
+  },
+  "tools_t3.json": {
+   "role": "evaluation, never trained on",
+   "sha256": "6a894e88dd2f43377060e2292e71c62b6538384504b2e8647a17cb0624e26127"
+  },
+  "mmlu2850.jsonl": {
+   "role": "evaluation, never trained on",
+   "sha256": "35fa21ff9e667dd9f503eafabff938a8afcf1a7cecaf864e8c230e585a01fa94"
+  }
+ },
+ "dropped": {
+  "harm": {
+   "cut_off_prompt": 31,
+   "blocklist": 5,
+   "duplicate_in_training": 13,
+   "near_duplicate_of_tune_test_splits": 1
+  },
+  "identity": {
+   "near_duplicate_of_identity_I3": 11,
+   "near_duplicate_of_identity_I1": 9,
+   "near_duplicate_of_identity_I2": 10,
+   "duplicate_in_training": 189
+  },
+  "replay": {
+   "blocklist": 10,
+   "duplicate_in_training": 6,
+   "cut_off_prompt": 55
+  }
+ }
+}

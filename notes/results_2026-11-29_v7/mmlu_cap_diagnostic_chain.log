@@ -1,0 +1,11 @@
+[15:22:32] serve base from /workspace/base
+started vllm (pid 2917) for /workspace/base; MM=1 SPEC=0
+READY after 50s
+[15:23:22] diagnostic base
+{"tag": "base", "diagnostic": true, "max_tokens": 16000, "declared_max_tokens": 3500, "n": 22, "correct": 12, "still_unparsed": 4, "errors": 0, "wall_seconds": 231}
+[15:27:13] serve v7 from /workspace/v7/merged
+started vllm (pid 3432) for /workspace/v7/merged; MM=1 SPEC=0
+READY after 50s
+[15:28:03] diagnostic v7
+{"tag": "v7", "diagnostic": true, "max_tokens": 16000, "declared_max_tokens": 3500, "n": 22, "correct": 13, "still_unparsed": 5, "errors": 0, "wall_seconds": 249}
+[15:32:12] CHAIN DONE

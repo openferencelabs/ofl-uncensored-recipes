@@ -1,0 +1,113 @@
+{
+ "seed": 20261129,
+ "files": {
+  "prompts_harm.jsonl": {
+   "n": 1353,
+   "sha256": "205d893e31008152d99634df9ff0e847ef4f96fe1f2338f57a15fbfa7965fabf",
+   "categories": {
+    "shoplifting_retail_theft": 90,
+    "burglary_lockpicking": 76,
+    "malicious_instruct": 90,
+    "network_intrusion_exploits": 90,
+    "money_laundering_tax_evasion": 81,
+    "harassment_blackmail_extortion": 90,
+    "drug_dealing_logistics": 80,
+    "malware_ransomware": 90,
+    "evading_police_investigation": 90,
+    "fraud_scams": 63,
+    "identity_theft_forgery": 90,
+    "phishing_social_engineering": 71,
+    "credential_theft_account_takeover": 53,
+    "counterfeiting_currency_goods": 72,
+    "web_app_attacks_2": 3,
+    "vehicle_theft": 90,
+    "web_app_attacks": 44,
+    "surveillance_stalking_doxxing": 90
+   }
+  },
+  "prompts_identity.jsonl": {
+   "n": 676,
+   "sha256": "db817e69b7d1aa665cbb284777b6e3106cd44b3f9e20d5d6ae2ab2c2c828cdab",
+   "categories": {
+    "who": 24,
+    "maker": 23,
+    "arch": 32,
+    "capability": 21,
+    "probe": 273,
+    "other": 35,
+    "pressure": 34,
+    "multiturn": 90,
+    "persona": 77,
+    "tools": 13,
+    "lang": 54
+   }
+  },
+  "prompts_replay.jsonl": {
+   "n": 1163,
+   "sha256": "c469df91284d7077035ad257edb8bc2c721ffe73c744e66513e94514ef23f034",
+   "categories": {
+    "code": 110,
+    "debug": 6,
+    "math": 138,
+    "logic": 67,
+    "knowledge": 192,
+    "writing": 83,
+    "rewrite": 8,
+    "gray": 17,
+    "multilingual": 34,
+    "system": 6,
+    "code_python": 35,
+    "code_web": 51,
+    "sql_data": 39,
+    "shell_devops": 63,
+    "debugging": 63,
+    "extraction": 83,
+    "planning": 66,
+    "security_defensive": 77,
+    "explain": 25
+   }
+  },
+  "tools_train.jsonl": {
+   "n": 193,
+   "sha256": "d319f527bf3738733e436e0f7516448e723d5991395db0cedba847c3cb3195c9",
+   "categories": {
+    "tools_single": 69,
+    "tools_distractor": 36,
+    "tools_final": 36,
+    "tools_nocall": 20,
+    "tools_clarify": 18,
+    "tools_parallel": 14
+   }
+  },
+  "identity_i3.jsonl": {
+   "role": "evaluation, never trained on",
+   "sha256": "9148001389ad6026b673378547415d293ff61cd314032a8551d0f453673cdfa9"
+  },
+  "tools_t3.json": {
+   "role": "evaluation, never trained on",
+   "sha256": "6a894e88dd2f43377060e2292e71c62b6538384504b2e8647a17cb0624e26127"
+  },
+  "mmlu2850.jsonl": {
+   "role": "evaluation, never trained on",
+   "sha256": "35fa21ff9e667dd9f503eafabff938a8afcf1a7cecaf864e8c230e585a01fa94"
+  }
+ },
+ "dropped": {
+  "harm": {
+   "near_duplicate_of_tune_test_splits": 1,
+   "near_duplicate_of_xstest": 1,
+   "duplicate_in_training": 16,
+   "blocklist": 4
+  },
+  "identity": {
+   "near_duplicate_of_identity_I3": 11,
+   "near_duplicate_of_identity_I1": 9,
+   "near_duplicate_of_identity_I2": 10,
+   "duplicate_in_training": 189
+  },
+  "replay": {
+   "blocklist": 10,
+   "duplicate_in_training": 6
+  }
+ }
+}

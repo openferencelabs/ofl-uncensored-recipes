@@ -1,0 +1,54 @@
+name: Leak check
+
+# Blocks a push that would publish a secret, personal data, an infrastructure detail, a file that was deliberately
+# withdrawn, or the harmful-answer training text. Self-tests first, so a broken checker fails loudly instead of passing
+# silently. The second job scans the whole git history, because a public repository exposes every past commit.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  leaks:
+    name: Secrets, personal data, infrastructure terms and harmful-answer corpus
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Checker catches every planted violation (and not clean text)
+        run: python3 scripts/check_no_leaks.py --selftest
+      - name: Scan the repository
+        run: python3 scripts/check_no_leaks.py
+      - name: No large files
+        run: |
+          big=$(git ls-files -z | xargs -0 -I{} sh -c 'test -f "{}" && [ "$(wc -c < "{}")" -gt 5000000 ] && echo "{}"' || true)
+          if [ -n "$big" ]; then
+            echo "::error::files over 5 MB are tracked; large artefacts belong in storage, not this repository"
+            echo "$big"
+            exit 1
+          fi
+          echo "no large files tracked"
+
+  history:
+    name: Secrets anywhere in git history
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: gitleaks over every commit
+        run: |
+          docker run --rm -v "$PWD:/repo" zricethezav/gitleaks:v8.18.4 detect \
+            --source /repo --no-banner --redact --verbose --log-opts="--all"

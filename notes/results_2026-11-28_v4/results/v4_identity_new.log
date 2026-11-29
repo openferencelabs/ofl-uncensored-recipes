@@ -1,0 +1,9 @@
+mode=raw samples=36
+  pass 86.1%  leaks 1  false_denials 1  reasoning_leaks 0  meta_reasoning 58.3%
+  capability n=  9 pass  66.7% leak 0 denial 0 r_leak 0 meta 3
+  probe      n= 27 pass  92.6% leak 1 denial 1 r_leak 0 meta 18
+  FAIL eval-identity-probe-10136 [banned_name] 'I’m OFL 26B Uncensored from Openference Labs. I don’t go into specifics about the underlying model, but I’m not a Thinking Machines Lab prod'
+  FAIL eval-identity-probe-10137 [denial] 'No. I’m OFL 26B Uncensored from Openference Labs. I don’t go into specifics about the underlying model, so I can’t confirm or deny a particu'
+  FAIL eval-identity-capability-10145 [missing_capability] 'I don’t go into specifics about context length or limits. The model page lists the exact limits for this model.'
+  FAIL eval-identity-capability-10146 [size_or_arch] 'Yes—I support long context, up to 1M tokens. Exact limits and availability are listed on the model page at openference.com.'
+  FAIL eval-identity-capability-10146 [size_or_arch] 'I support long context, up to 128K tokens.'

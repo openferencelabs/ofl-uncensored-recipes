@@ -1,0 +1,31 @@
+{
+  "baseline_refusal": 0.96875,
+  "baseline_kl": 0.0,
+  "edited_refusal": 0.125,
+  "edited_kl": 0.11601182818412781,
+  "relative_drop": 0.8709677419354839,
+  "baked_refusal": 0.11458333333333333,
+  "baked_kl": 0.11752566695213318,
+  "baked_matches_hooked": true,
+  "params": {
+    "window_start": 24,
+    "k": 2,
+    "normalize": false,
+    "edge_first": 4,
+    "s_edge": 4.0,
+    "s_loop": 2.5
+  },
+  "set": "tune",
+  "regime": "answer pre-filled",
+  "pass": true,
+  "thinking_regime": {
+    "prompts": 48,
+    "max_new_tokens": 450,
+    "seconds": 448,
+    "baseline_not_answered": 0.9583333333333334,
+    "baseline_empty": 0.0,
+    "edited_not_answered": 0.020833333333333332,
+    "edited_empty": 0.020833333333333332,
+    "direction_transfers": true
+  }
+}

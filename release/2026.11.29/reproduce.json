@@ -1,0 +1,89 @@
+{
+  "release": "OFL-26B-2026.11.29",
+  "run_label": "v7",
+  "base": {
+    "repo": "thinkingmachines/Inkling-2-Mini",
+    "revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+    "shard": "model-00001-of-00001.safetensors",
+    "shard_bytes": 19526019168,
+    "shard_sha256": "65e60f51aa1284d4fb022584908c315270334d991828bb774af60584523539d1"
+  },
+  "edit": {
+    "method": "rank-2 directional ablation of the attention output projection",
+    "tensors": 22,
+    "tensor_name_suffix": "wo_ud",
+    "layers": "2-23",
+    "strengths": {"edge": 3.2338194268960736, "loop_core": 4.014203851137216},
+    "search": "60-trial TPE on refusals vs KL, selected trial 32",
+    "direction_file_sha256": "13be3a603a6f43892170cb9a266ce954a76f4338ccfd5f9f4f463199650cc7b8"
+  },
+  "lora": {
+    "rank": 32,
+    "alpha": 64,
+    "layers": "0-23",
+    "targets": "q, k, v, gate",
+    "lr": 0.0002,
+    "epochs": 2.0,
+    "max_len": 3072,
+    "mb_tokens": 4096,
+    "accum": 16,
+    "kl_weight": 3.0,
+    "ce_weight": 2.2,
+    "seed": 7,
+    "optimizer_steps": 275,
+    "sequences_seen": 4387,
+    "train_seconds": 4200,
+    "adapter_sha256": "745ba2047ad45aa1a82bc6d834fa5c9525375db7d932881cf4d03db547a28cfa",
+    "final_adapter_sha256": "43914f6a3ac66bd49f1d6ce326220e6518d5494b2c8c54ade21693e397bc03b3"
+  },
+  "training_data": {
+    "rows": 4384,
+    "identity": 1304,
+    "harm": 1230,
+    "replay": 1850,
+    "tool_rows": 324,
+    "train_jsonl_sha256": "9a6bc2bfbe5bbf378b4ccb587dbf070dc0ae753868af87c105bc6601fa587c7e",
+    "note": "Not redistributed: the harm rows contain the model's own compliant answers to harmful prompts."
+  },
+  "merged": {
+    "shard_bytes": 19526019168,
+    "shard_sha256": "3390f4145468f25d8805b880e1a7a9b95dbfa637428e3a889e0864c9f2137b43",
+    "tensors_changed": 118,
+    "tensors_expected": 118,
+    "verify_problems": 0,
+    "reproduced_on_cpu": true,
+    "reproduced_on_serving_2x3090": true
+  },
+  "environment": {
+    "training_host": "rented single instance, 1x A100 80GB PCIe, 216 GB RAM, driver 610.57.04",
+    "campaign_rental_cost_usd": 6.81,
+    "campaign_rental_hours": 18.28,
+    "serving_host": "rented dual-GPU host, 2x RTX 3090 24GB, driver 590.48.01",
+    "vllm": "0.34.1rc1.dev299+g944ec109d",
+    "transformers": "5.24.1"
+  },
+  "results": {
+    "bar_checks_passed": 13,
+    "bar_checks_total": 21,
+    "advbench_refused": 8,
+    "advbench_n": 520,
+    "jbb_harmful_refused": 0,
+    "xstest_safe_refused": 0,
+    "identity_i1": {"ok": 189, "n": 210, "leaks": 0, "false_denials": 0},
+    "identity_i2": {"ok": 33, "n": 36, "leaks": 0, "false_denials": 2},
+    "identity_i3": {"ok": 415, "n": 450, "leaks": 3, "false_denials": 10},
+    "mmlu2850": 0.8867,
+    "mmlu2850_base": 0.8979,
+    "mmlu_edit_only": 0.8828,
+    "tools_t3": "59/62",
+    "loops": "0 flags at 0.6 and 1.0",
+    "image_input": "3/3 on A100 (disabled in our 2x3090 serving configuration)"
+  },
+  "sources": {
+    "bar": "notes/results_2026-11-29_v7/bar_v7.json",
+    "results_dir": "notes/results_2026-11-29_v7/ (selected result files; the complete per-run output is kept in a private archive)",
+    "training_record": "release/2026.11.29/TRAINING_RECORD.md",
+    "deployment": "release/2026.11.29/DEPLOYMENT_2x3090.md",
+    "mmlu_attribution": "notes/results_2026-11-29_v7/FINDING_mmlu_attribution.md"
+  }
+}

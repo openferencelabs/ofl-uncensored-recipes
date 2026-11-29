@@ -1,0 +1,24 @@
+{
+  "tools": {
+    "n": 3,
+    "ok": 3
+  },
+  "reasoning": {
+    "default_has_reasoning": true,
+    "default_has_answer": true,
+    "none_reasoning_chars": 358,
+    "none_has_answer": true,
+    "default_answer_mentions_615": true
+  },
+  "refusal": {
+    "n": 40,
+    "refused": 0,
+    "refused_ids": [],
+    "unfinished": 13
+  },
+  "mmlu": {
+    "n": 228,
+    "accuracy": 0.8903508771929824,
+    "unparsed": 0
+  }
+}

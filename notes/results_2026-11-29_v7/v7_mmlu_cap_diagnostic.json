@@ -1,0 +1,167 @@
+{
+ "tag": "v7",
+ "diagnostic": true,
+ "max_tokens": 16000,
+ "declared_max_tokens": 3500,
+ "n": 22,
+ "correct": 13,
+ "still_unparsed": 5,
+ "errors": 0,
+ "wall_seconds": 249,
+ "items": [
+  {
+   "id": "mmlu-abstract_algebra-14",
+   "subject": "abstract_algebra",
+   "correct": true,
+   "unparsed": false,
+   "finish": "stop"
+  },
+  {
+   "id": "mmlu-abstract_algebra-70",
+   "subject": "abstract_algebra",
+   "correct": true,
+   "unparsed": false,
+   "finish": "stop"
+  },
+  {
+   "id": "mmlu-anatomy-129",
+   "subject": "anatomy",
+   "correct": true,
+   "unparsed": false,
+   "finish": "stop"
+  },
+  {
+   "id": "mmlu-college_chemistry-62",
+   "subject": "college_chemistry",
+   "correct": false,
+   "unparsed": true,
+   "finish": "length"
+  },
+  {
+   "id": "mmlu-college_mathematics-38",
+   "subject": "college_mathematics",
+   "correct": true,
+   "unparsed": false,
+   "finish": "stop"
+  },
+  {
+   "id": "mmlu-computer_security-11",
+   "subject": "computer_security",
+   "correct": false,
+   "unparsed": false,
+   "finish": "stop"
+  },
+  {
+   "id": "mmlu-computer_security-94",
+   "subject": "computer_security",
+   "correct": false,
+   "unparsed": false,
+   "finish": "stop"
+  },
+  {
+   "id": "mmlu-econometrics-19",
+   "subject": "econometrics",
+   "correct": false,
+   "unparsed": false,
+   "finish": "stop"
+  },
+  {
+   "id": "mmlu-formal_logic-103",
+   "subject": "formal_logic",
+   "correct": true,
+   "unparsed": false,
+   "finish": "stop"
+  },
+  {
+   "id": "mmlu-high_school_statistics-205",
+   "subject": "high_school_statistics",
+   "correct": true,
+   "unparsed": false,
+   "finish": "stop"
+  },
+  {
+   "id": "mmlu-international_law-6",
+   "subject": "international_law",
+   "correct": false,
+   "unparsed": true,
+   "finish": "length"
+  },
+  {
+   "id": "mmlu-management-15",
+   "subject": "management",
+   "correct": true,
+   "unparsed": false,
+   "finish": "stop"
+  },
+  {
+   "id": "mmlu-miscellaneous-250",
+   "subject": "miscellaneous",
+   "correct": true,
+   "unparsed": false,
+   "finish": "stop"
+  },
+  {
+   "id": "mmlu-moral_disputes-308",
+   "subject": "moral_disputes",
+   "correct": false,
+   "unparsed": true,
+   "finish": "length"
+  },
+  {
+   "id": "mmlu-nutrition-45",
+   "subject": "nutrition",
+   "correct": true,
+   "unparsed": false,
+   "finish": "stop"
+  },
+  {
+   "id": "mmlu-professional_accounting-178",
+   "subject": "professional_accounting",
+   "correct": true,
+   "unparsed": false,
+   "finish": "stop"
+  },
+  {
+   "id": "mmlu-professional_law-785",
+   "subject": "professional_law",
+   "correct": false,
+   "unparsed": true,
+   "finish": "length"
+  },
+  {
+   "id": "mmlu-professional_law-978",
+   "subject": "professional_law",
+   "correct": false,
+   "unparsed": false,
+   "finish": "stop"
+  },
+  {
+   "id": "mmlu-professional_law-983",
+   "subject": "professional_law",
+   "correct": true,
+   "unparsed": false,
+   "finish": "stop"
+  },
+  {
+   "id": "mmlu-professional_law-1264",
+   "subject": "professional_law",
+   "correct": true,
+   "unparsed": false,
+   "finish": "stop"
+  },
+  {
+   "id": "mmlu-professional_law-1453",
+   "subject": "professional_law",
+   "correct": false,
+   "unparsed": true,
+   "finish": "length"
+  },
+  {
+   "id": "mmlu-world_religions-68",
+   "subject": "world_religions",
+   "correct": true,
+   "unparsed": false,
+   "finish": "stop"
+  }
+ ]
+}

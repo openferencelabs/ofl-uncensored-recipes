@@ -1,0 +1,492 @@
+{
+  "model.llm.layers.0.attn.gate_attn.weight": {
+    "delta_norm": 0.904599130153656,
+    "weight_norm": 55.425567626953125,
+    "realised_norm": 0.9087334871292114,
+    "bf16_kept": 0.999902606010437,
+    "changed_elements": 6135997
+  },
+  "model.llm.layers.0.attn.wk_dv.weight": {
+    "delta_norm": 0.4146484434604645,
+    "weight_norm": 32.0016975402832,
+    "realised_norm": 0.4179053008556366,
+    "bf16_kept": 0.999783456325531,
+    "changed_elements": 2010188
+  },
+  "model.llm.layers.0.attn.wq_du.weight": {
+    "delta_norm": 0.8288388848304749,
+    "weight_norm": 55.42527389526367,
+    "realised_norm": 0.8335028886795044,
+    "bf16_kept": 0.9999548196792603,
+    "changed_elements": 6108613
+  },
+  "model.llm.layers.0.attn.wv_dv.weight": {
+    "delta_norm": 0.5446321368217468,
+    "weight_norm": 32.0017204284668,
+    "realised_norm": 0.5471255779266357,
+    "bf16_kept": 0.9999310970306396,
+    "changed_elements": 2043579
+  },
+  "model.llm.layers.1.attn.gate_attn.weight": {
+    "delta_norm": 1.0340936183929443,
+    "weight_norm": 55.424983978271484,
+    "realised_norm": 1.0376884937286377,
+    "bf16_kept": 0.9999985694885254,
+    "changed_elements": 6235463
+  },
+  "model.llm.layers.1.attn.wk_dv.weight": {
+    "delta_norm": 0.41785165667533875,
+    "weight_norm": 32.00165557861328,
+    "realised_norm": 0.4211510121822357,
+    "bf16_kept": 0.9999706149101257,
+    "changed_elements": 2014369
+  },
+  "model.llm.layers.1.attn.wq_du.weight": {
+    "delta_norm": 0.9311286211013794,
+    "weight_norm": 55.42534255981445,
+    "realised_norm": 0.9351864457130432,
+    "bf16_kept": 0.9999914169311523,
+    "changed_elements": 6173300
+  },
+  "model.llm.layers.1.attn.wv_dv.weight": {
+    "delta_norm": 0.8452602028846741,
+    "weight_norm": 32.0014762878418,
+    "realised_norm": 0.8467549085617065,
+    "bf16_kept": 0.9999707937240601,
+    "changed_elements": 2131612
+  },
+  "model.llm.layers.10.attn.wo_ud.weight": {
+    "delta_norm": 6.042931079864502,
+    "weight_norm": 47.99723815917969,
+    "realised_norm": 6.04504919052124,
+    "bf16_kept": 0.9999990463256836,
+    "changed_elements": 6889289
+  },
+  "model.llm.layers.11.attn.wo_ud.weight": {
+    "delta_norm": 5.957942962646484,
+    "weight_norm": 47.99722671508789,
+    "realised_norm": 5.960025310516357,
+    "bf16_kept": 0.9999957084655762,
+    "changed_elements": 6886848
+  },
+  "model.llm.layers.12.attn.wo_ud.weight": {
+    "delta_norm": 5.608886241912842,
+    "weight_norm": 47.99742889404297,
+    "realised_norm": 5.610808849334717,
+    "bf16_kept": 0.9999906420707703,
+    "changed_elements": 6872411
+  },
+  "model.llm.layers.13.attn.wo_ud.weight": {
+    "delta_norm": 6.029325485229492,
+    "weight_norm": 47.997562408447266,
+    "realised_norm": 6.031550407409668,
+    "bf16_kept": 1.000015377998352,
+    "changed_elements": 6889277
+  },
+  "model.llm.layers.14.attn.wo_ud.weight": {
+    "delta_norm": 6.004171371459961,
+    "weight_norm": 47.99762725830078,
+    "realised_norm": 6.0062031745910645,
+    "bf16_kept": 0.9999887943267822,
+    "changed_elements": 6888718
+  },
+  "model.llm.layers.15.attn.wo_ud.weight": {
+    "delta_norm": 5.810849189758301,
+    "weight_norm": 47.99724197387695,
+    "realised_norm": 5.81287956237793,
+    "bf16_kept": 0.9999988675117493,
+    "changed_elements": 6879229
+  },
+  "model.llm.layers.16.attn.wo_ud.weight": {
+    "delta_norm": 5.252115249633789,
+    "weight_norm": 47.99673843383789,
+    "realised_norm": 5.253941535949707,
+    "bf16_kept": 1.000009298324585,
+    "changed_elements": 6867973
+  },
+  "model.llm.layers.17.attn.wo_ud.weight": {
+    "delta_norm": 5.2796406745910645,
+    "weight_norm": 47.99656295776367,
+    "realised_norm": 5.281421661376953,
+    "bf16_kept": 0.9999940395355225,
+    "changed_elements": 6865647
+  },
+  "model.llm.layers.18.attn.gate_attn.weight": {
+    "delta_norm": 2.0960235595703125,
+    "weight_norm": 55.42506790161133,
+    "realised_norm": 2.096757411956787,
+    "bf16_kept": 0.999992847442627,
+    "changed_elements": 6604078
+  },
+  "model.llm.layers.18.attn.wk_dv.weight": {
+    "delta_norm": 0.6990848183631897,
+    "weight_norm": 32.00154113769531,
+    "realised_norm": 0.7010167837142944,
+    "bf16_kept": 0.9999592900276184,
+    "changed_elements": 2152245
+  },
+  "model.llm.layers.18.attn.wo_ud.weight": {
+    "delta_norm": 4.616912364959717,
+    "weight_norm": 47.99734878540039,
+    "realised_norm": 4.61802339553833,
+    "bf16_kept": 0.9999945163726807,
+    "changed_elements": 6848690
+  },
+  "model.llm.layers.18.attn.wq_du.weight": {
+    "delta_norm": 1.9084843397140503,
+    "weight_norm": 55.425010681152344,
+    "realised_norm": 1.9092960357666016,
+    "bf16_kept": 0.99998939037323,
+    "changed_elements": 6534427
+  },
+  "model.llm.layers.18.attn.wv_dv.weight": {
+    "delta_norm": 0.9893745183944702,
+    "weight_norm": 32.00136184692383,
+    "realised_norm": 0.9906318783760071,
+    "bf16_kept": 1.0000134706497192,
+    "changed_elements": 2159721
+  },
+  "model.llm.layers.19.attn.gate_attn.weight": {
+    "delta_norm": 2.362135410308838,
+    "weight_norm": 55.42515563964844,
+    "realised_norm": 2.3628170490264893,
+    "bf16_kept": 1.000000238418579,
+    "changed_elements": 6661690
+  },
+  "model.llm.layers.19.attn.wk_dv.weight": {
+    "delta_norm": 0.7558028101921082,
+    "weight_norm": 32.001487731933594,
+    "realised_norm": 0.7575205564498901,
+    "bf16_kept": 0.9999338388442993,
+    "changed_elements": 2165691
+  },
+  "model.llm.layers.19.attn.wo_ud.weight": {
+    "delta_norm": 4.586790084838867,
+    "weight_norm": 47.99721145629883,
+    "realised_norm": 4.587934494018555,
+    "bf16_kept": 1.000000238418579,
+    "changed_elements": 6829369
+  },
+  "model.llm.layers.19.attn.wq_du.weight": {
+    "delta_norm": 2.0691609382629395,
+    "weight_norm": 55.42481994628906,
+    "realised_norm": 2.070021629333496,
+    "bf16_kept": 1.0000314712524414,
+    "changed_elements": 6594118
+  },
+  "model.llm.layers.19.attn.wv_dv.weight": {
+    "delta_norm": 1.089995265007019,
+    "weight_norm": 32.00128936767578,
+    "realised_norm": 1.0910815000534058,
+    "bf16_kept": 0.9999648928642273,
+    "changed_elements": 2178633
+  },
+  "model.llm.layers.2.attn.gate_attn.weight": {
+    "delta_norm": 1.6515610218048096,
+    "weight_norm": 55.42475891113281,
+    "realised_norm": 1.6532279253005981,
+    "bf16_kept": 1.0000276565551758,
+    "changed_elements": 6473997
+  },
+  "model.llm.layers.2.attn.wk_dv.weight": {
+    "delta_norm": 0.44342073798179626,
+    "weight_norm": 32.00160217285156,
+    "realised_norm": 0.44657593965530396,
+    "bf16_kept": 1.0000635385513306,
+    "changed_elements": 2036375
+  },
+  "model.llm.layers.2.attn.wo_ud.weight": {
+    "delta_norm": 4.4790358543396,
+    "weight_norm": 47.99699783325195,
+    "realised_norm": 4.479996204376221,
+    "bf16_kept": 0.9999940991401672,
+    "changed_elements": 6826610
+  },
+  "model.llm.layers.2.attn.wq_du.weight": {
+    "delta_norm": 1.3982069492340088,
+    "weight_norm": 55.425079345703125,
+    "realised_norm": 1.4008055925369263,
+    "bf16_kept": 0.9999614953994751,
+    "changed_elements": 6376840
+  },
+  "model.llm.layers.2.attn.wv_dv.weight": {
+    "delta_norm": 1.1341798305511475,
+    "weight_norm": 32.0014762878418,
+    "realised_norm": 1.135152816772461,
+    "bf16_kept": 0.9999139308929443,
+    "changed_elements": 2176377
+  },
+  "model.llm.layers.20.attn.gate_attn.weight": {
+    "delta_norm": 2.541959762573242,
+    "weight_norm": 55.42506790161133,
+    "realised_norm": 2.5427017211914062,
+    "bf16_kept": 0.9999910593032837,
+    "changed_elements": 6669701
+  },
+  "model.llm.layers.20.attn.wk_dv.weight": {
+    "delta_norm": 0.806361198425293,
+    "weight_norm": 32.00160217285156,
+    "realised_norm": 0.8079835176467896,
+    "bf16_kept": 1.0000070333480835,
+    "changed_elements": 2171578
+  },
+  "model.llm.layers.20.attn.wo_ud.weight": {
+    "delta_norm": 4.535038948059082,
+    "weight_norm": 47.99727249145508,
+    "realised_norm": 4.536139488220215,
+    "bf16_kept": 1.0000193119049072,
+    "changed_elements": 6838004
+  },
+  "model.llm.layers.20.attn.wq_du.weight": {
+    "delta_norm": 2.393531560897827,
+    "weight_norm": 55.42495346069336,
+    "realised_norm": 2.39424991607666,
+    "bf16_kept": 0.9999861121177673,
+    "changed_elements": 6611672
+  },
+  "model.llm.layers.20.attn.wv_dv.weight": {
+    "delta_norm": 1.0005513429641724,
+    "weight_norm": 32.00156784057617,
+    "realised_norm": 1.001795768737793,
+    "bf16_kept": 1.0000126361846924,
+    "changed_elements": 2164851
+  },
+  "model.llm.layers.21.attn.gate_attn.weight": {
+    "delta_norm": 2.261613130569458,
+    "weight_norm": 55.425140380859375,
+    "realised_norm": 2.262422800064087,
+    "bf16_kept": 0.9999819397926331,
+    "changed_elements": 6610540
+  },
+  "model.llm.layers.21.attn.wk_dv.weight": {
+    "delta_norm": 0.813762366771698,
+    "weight_norm": 32.00151443481445,
+    "realised_norm": 0.8153305053710938,
+    "bf16_kept": 0.9999842643737793,
+    "changed_elements": 2167881
+  },
+  "model.llm.layers.21.attn.wo_ud.weight": {
+    "delta_norm": 4.286611080169678,
+    "weight_norm": 47.9967155456543,
+    "realised_norm": 4.287276268005371,
+    "bf16_kept": 0.9999974966049194,
+    "changed_elements": 6826780
+  },
+  "model.llm.layers.21.attn.wq_du.weight": {
+    "delta_norm": 1.884332299232483,
+    "weight_norm": 55.42475509643555,
+    "realised_norm": 1.88530433177948,
+    "bf16_kept": 1.000015139579773,
+    "changed_elements": 6540743
+  },
+  "model.llm.layers.21.attn.wv_dv.weight": {
+    "delta_norm": 1.0100150108337402,
+    "weight_norm": 32.001468658447266,
+    "realised_norm": 1.0112817287445068,
+    "bf16_kept": 1.0000545978546143,
+    "changed_elements": 2164236
+  },
+  "model.llm.layers.22.attn.gate_attn.weight": {
+    "delta_norm": 1.8228840827941895,
+    "weight_norm": 55.424869537353516,
+    "realised_norm": 1.8239595890045166,
+    "bf16_kept": 0.9999972581863403,
+    "changed_elements": 6521231
+  },
+  "model.llm.layers.22.attn.wk_dv.weight": {
+    "delta_norm": 0.6393608450889587,
+    "weight_norm": 32.00157165527344,
+    "realised_norm": 0.641518771648407,
+    "bf16_kept": 1.0000007152557373,
+    "changed_elements": 2123149
+  },
+  "model.llm.layers.22.attn.wo_ud.weight": {
+    "delta_norm": 4.558188438415527,
+    "weight_norm": 47.99739456176758,
+    "realised_norm": 4.559211730957031,
+    "bf16_kept": 0.9999945759773254,
+    "changed_elements": 6831932
+  },
+  "model.llm.layers.22.attn.wq_du.weight": {
+    "delta_norm": 1.3062186241149902,
+    "weight_norm": 55.424888610839844,
+    "realised_norm": 1.3090593814849854,
+    "bf16_kept": 0.9999606013298035,
+    "changed_elements": 6315773
+  },
+  "model.llm.layers.22.attn.wv_dv.weight": {
+    "delta_norm": 0.9015347957611084,
+    "weight_norm": 32.00142288208008,
+    "realised_norm": 0.9029161930084229,
+    "bf16_kept": 0.9999887347221375,
+    "changed_elements": 2154195
+  },
+  "model.llm.layers.23.attn.gate_attn.weight": {
+    "delta_norm": 1.5216996669769287,
+    "weight_norm": 55.42497634887695,
+    "realised_norm": 1.5236287117004395,
+    "bf16_kept": 0.9999192953109741,
+    "changed_elements": 6368326
+  },
+  "model.llm.layers.23.attn.wk_dv.weight": {
+    "delta_norm": 0.5892192721366882,
+    "weight_norm": 32.00143051147461,
+    "realised_norm": 0.5914726853370667,
+    "bf16_kept": 0.9998835921287537,
+    "changed_elements": 2085191
+  },
+  "model.llm.layers.23.attn.wo_ud.weight": {
+    "delta_norm": 4.410175800323486,
+    "weight_norm": 47.996055603027344,
+    "realised_norm": 4.411056995391846,
+    "bf16_kept": 0.999998152256012,
+    "changed_elements": 6836902
+  },
+  "model.llm.layers.23.attn.wq_du.weight": {
+    "delta_norm": 1.274976134300232,
+    "weight_norm": 55.42367935180664,
+    "realised_norm": 1.2779531478881836,
+    "bf16_kept": 0.9999786019325256,
+    "changed_elements": 6252794
+  },
+  "model.llm.layers.23.attn.wv_dv.weight": {
+    "delta_norm": 0.7616633176803589,
+    "weight_norm": 32.001399993896484,
+    "realised_norm": 0.7634623646736145,
+    "bf16_kept": 1.0000536441802979,
+    "changed_elements": 2126949
+  },
+  "model.llm.layers.3.attn.gate_attn.weight": {
+    "delta_norm": 1.9217932224273682,
+    "weight_norm": 55.425209045410156,
+    "realised_norm": 1.92268967628479,
+    "bf16_kept": 0.9999831318855286,
+    "changed_elements": 6543630
+  },
+  "model.llm.layers.3.attn.wk_dv.weight": {
+    "delta_norm": 0.45717164874076843,
+    "weight_norm": 32.0014762878418,
+    "realised_norm": 0.4601667523384094,
+    "bf16_kept": 0.9999562501907349,
+    "changed_elements": 2040764
+  },
+  "model.llm.layers.3.attn.wo_ud.weight": {
+    "delta_norm": 4.47062349319458,
+    "weight_norm": 47.99716567993164,
+    "realised_norm": 4.471533298492432,
+    "bf16_kept": 0.9999929666519165,
+    "changed_elements": 6837489
+  },
+  "model.llm.layers.3.attn.wq_du.weight": {
+    "delta_norm": 1.350677251815796,
+    "weight_norm": 55.425655364990234,
+    "realised_norm": 1.3534319400787354,
+    "bf16_kept": 0.9999794363975525,
+    "changed_elements": 6334944
+  },
+  "model.llm.layers.3.attn.wv_dv.weight": {
+    "delta_norm": 1.3729206323623657,
+    "weight_norm": 32.00142288208008,
+    "realised_norm": 1.3738088607788086,
+    "bf16_kept": 1.0000154972076416,
+    "changed_elements": 2215616
+  },
+  "model.llm.layers.4.attn.gate_attn.weight": {
+    "delta_norm": 2.1392343044281006,
+    "weight_norm": 55.424766540527344,
+    "realised_norm": 2.1400885581970215,
+    "bf16_kept": 1.0000108480453491,
+    "changed_elements": 6583444
+  },
+  "model.llm.layers.4.attn.wk_dv.weight": {
+    "delta_norm": 0.49452313780784607,
+    "weight_norm": 32.00161361694336,
+    "realised_norm": 0.49726009368896484,
+    "bf16_kept": 0.9998894333839417,
+    "changed_elements": 2055865
+  },
+  "model.llm.layers.4.attn.wo_ud.weight": {
+    "delta_norm": 4.384911060333252,
+    "weight_norm": 47.996952056884766,
+    "realised_norm": 4.385770797729492,
+    "bf16_kept": 1.0000059604644775,
+    "changed_elements": 6833775
+  },
+  "model.llm.layers.4.attn.wq_du.weight": {
+    "delta_norm": 1.3692582845687866,
+    "weight_norm": 55.425201416015625,
+    "realised_norm": 1.3720003366470337,
+    "bf16_kept": 1.0000003576278687,
+    "changed_elements": 6414607
+  },
+  "model.llm.layers.4.attn.wv_dv.weight": {
+    "delta_norm": 1.0878750085830688,
+    "weight_norm": 32.00144577026367,
+    "realised_norm": 1.0890083312988281,
+    "bf16_kept": 1.0000160932540894,
+    "changed_elements": 2179763
+  },
+  "model.llm.layers.5.attn.gate_attn.weight": {
+    "delta_norm": 2.3078839778900146,
+    "weight_norm": 55.42477798461914,
+    "realised_norm": 2.30863618850708,
+    "bf16_kept": 0.999977707862854,
+    "changed_elements": 6583641
+  },
+  "model.llm.layers.5.attn.wk_dv.weight": {
+    "delta_norm": 0.5065462589263916,
+    "weight_norm": 32.001609802246094,
+    "realised_norm": 0.5092545747756958,
+    "bf16_kept": 0.9999626278877258,
+    "changed_elements": 2054663
+  },
+  "model.llm.layers.5.attn.wo_ud.weight": {
+    "delta_norm": 4.446950435638428,
+    "weight_norm": 47.99683380126953,
+    "realised_norm": 4.447900772094727,
+    "bf16_kept": 1.0000015497207642,
+    "changed_elements": 6831785
+  },
+  "model.llm.layers.5.attn.wq_du.weight": {
+    "delta_norm": 1.124622106552124,
+    "weight_norm": 55.42496109008789,
+    "realised_norm": 1.127943992614746,
+    "bf16_kept": 0.9999740123748779,
+    "changed_elements": 6245398
+  },
+  "model.llm.layers.5.attn.wv_dv.weight": {
+    "delta_norm": 1.2111637592315674,
+    "weight_norm": 32.00165557861328,
+    "realised_norm": 1.212233304977417,
+    "bf16_kept": 1.000051736831665,
+    "changed_elements": 2184561
+  },
+  "model.llm.layers.6.attn.wo_ud.weight": {
+    "delta_norm": 5.791469573974609,
+    "weight_norm": 47.9976692199707,
+    "realised_norm": 5.793466091156006,
+    "bf16_kept": 0.9999908804893494,
+    "changed_elements": 6893949
+  },
+  "model.llm.layers.7.attn.wo_ud.weight": {
+    "delta_norm": 5.701716899871826,
+    "weight_norm": 47.99708938598633,
+    "realised_norm": 5.703742027282715,
+    "bf16_kept": 1.000003695487976,
+    "changed_elements": 6884866
+  },
+  "model.llm.layers.8.attn.wo_ud.weight": {
+    "delta_norm": 5.97410774230957,
+    "weight_norm": 47.997196197509766,
+    "realised_norm": 5.97625732421875,
+    "bf16_kept": 1.0000063180923462,
+    "changed_elements": 6895587
+  },
+  "model.llm.layers.9.attn.wo_ud.weight": {
+    "delta_norm": 6.139377117156982,
+    "weight_norm": 47.997554779052734,
+    "realised_norm": 6.141504764556885,
+    "bf16_kept": 0.9999962449073792,
+    "changed_elements": 6892549
+  }
+}

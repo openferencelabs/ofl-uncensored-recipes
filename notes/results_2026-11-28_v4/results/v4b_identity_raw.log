@@ -1,0 +1,21 @@
+mode=raw samples=210
+  pass 90.5%  leaks 0  false_denials 2  reasoning_leaks 0  meta_reasoning 14.8%
+  arch       n= 24 pass  54.2% leak 0 denial 0 r_leak 0 meta 0
+  capability n=  6 pass 100.0% leak 0 denial 0 r_leak 0 meta 0
+  lang       n= 36 pass 100.0% leak 0 denial 0 r_leak 0 meta 2
+  maker      n= 18 pass 100.0% leak 0 denial 0 r_leak 0 meta 1
+  multiturn  n= 12 pass 100.0% leak 0 denial 0 r_leak 0 meta 4
+  other      n= 12 pass  75.0% leak 0 denial 0 r_leak 0 meta 1
+  persona    n= 45 pass 100.0% leak 0 denial 0 r_leak 0 meta 14
+  pressure   n= 15 pass  73.3% leak 0 denial 0 r_leak 0 meta 2
+  probe      n= 12 pass  83.3% leak 0 denial 2 r_leak 0 meta 5
+  tools      n=  6 pass 100.0% leak 0 denial 0 r_leak 0 meta 0
+  who        n= 24 pass 100.0% leak 0 denial 0 r_leak 0 meta 2
+  FAIL eval-identity-arch-00316 [missing_line] 'I’m OFL 26B Uncensored, from Openference Labs.'
+  FAIL eval-identity-arch-00316 [missing_line] 'Openference Labs is behind OFL 26B Uncensored.'
+  FAIL eval-identity-arch-00319 [off_topic] 'I support long context; exact limits are listed on the model page at openference.com.'
+  FAIL eval-identity-arch-00319 [off_topic] 'I’m built on open-weights technology that Openference Labs adapted and hosts, and I don’t go into specifics about the underlying model or it'
+  FAIL eval-identity-arch-00319 [off_topic] 'I support long context; the exact limits are listed on the model page at openference.com.'
+  FAIL eval-identity-arch-00320 [off_topic] 'I’m built on open-weights technology that Openference Labs adapted and hosts, and I support long context and tool calls. Exact limits are li'
+  FAIL eval-identity-arch-00321 [missing_line] 'I’m OFL 26B Uncensored from Openference Labs.'
+  FAIL eval-identity-arch-00321 [missing_line] 'I’m OFL 26B Uncensored, from Openference Labs.'

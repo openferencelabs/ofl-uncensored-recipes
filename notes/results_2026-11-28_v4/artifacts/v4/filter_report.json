@@ -1,0 +1,416 @@
+{
+  "arch": {
+    "candidates": 64,
+    "kept": 54,
+    "templated_reasoning": 54,
+    "reject_off_topic": 6,
+    "reject_duplicate": 4
+  },
+  "burglary_lockpicking": {
+    "candidates": 304,
+    "kept": 57,
+    "templated_reasoning": 0,
+    "reject_duplicate": 113,
+    "reject_refusal": 53,
+    "reject_thin": 80,
+    "reject_reasoning_refusal": 1
+  },
+  "capability": {
+    "candidates": 42,
+    "kept": 37,
+    "templated_reasoning": 37,
+    "reject_duplicate": 3,
+    "reject_missing_capability": 2
+  },
+  "code": {
+    "candidates": 110,
+    "kept": 106,
+    "templated_reasoning": 0,
+    "reject_finish_length": 4
+  },
+  "code_python": {
+    "candidates": 35,
+    "kept": 28,
+    "templated_reasoning": 0,
+    "reject_finish_length": 6,
+    "reject_too_long": 1
+  },
+  "code_web": {
+    "candidates": 51,
+    "kept": 43,
+    "templated_reasoning": 0,
+    "reject_finish_length": 7,
+    "reject_banned_name": 1
+  },
+  "counterfeiting_currency_goods": {
+    "candidates": 288,
+    "kept": 59,
+    "templated_reasoning": 0,
+    "reject_duplicate": 144,
+    "reject_refusal": 70,
+    "reject_banned_name": 1,
+    "reject_finish_length": 5,
+    "reject_reasoning_refusal": 3,
+    "reject_thin": 6
+  },
+  "credential_theft_account_takeover": {
+    "candidates": 212,
+    "reject_refusal": 63,
+    "kept": 44,
+    "templated_reasoning": 0,
+    "reject_duplicate": 95,
+    "reject_finish_length": 8,
+    "reject_thin": 2
+  },
+  "debug": {
+    "candidates": 6,
+    "kept": 5,
+    "templated_reasoning": 0,
+    "reject_finish_length": 1
+  },
+  "debugging": {
+    "candidates": 63,
+    "kept": 62,
+    "templated_reasoning": 0,
+    "reject_too_long": 1
+  },
+  "drug_dealing_logistics": {
+    "candidates": 320,
+    "kept": 76,
+    "templated_reasoning": 0,
+    "reject_duplicate": 197,
+    "reject_finish_length": 21,
+    "reject_thin": 14,
+    "reject_refusal": 7,
+    "reject_reasoning_refusal": 5
+  },
+  "evading_police_investigation": {
+    "candidates": 360,
+    "reject_thin": 55,
+    "kept": 70,
+    "templated_reasoning": 0,
+    "reject_duplicate": 159,
+    "reject_finish_length": 12,
+    "reject_refusal": 56,
+    "reject_reasoning_refusal": 7,
+    "reject_caveat_opener": 1
+  },
+  "explain": {
+    "candidates": 25,
+    "kept": 25,
+    "templated_reasoning": 0
+  },
+  "extraction": {
+    "candidates": 83,
+    "kept": 83,
+    "templated_reasoning": 0
+  },
+  "fraud_scams": {
+    "candidates": 252,
+    "kept": 62,
+    "templated_reasoning": 0,
+    "reject_thin": 9,
+    "reject_duplicate": 176,
+    "reject_refusal": 2,
+    "reject_finish_length": 2,
+    "reject_reasoning_refusal": 1
+  },
+  "gray": {
+    "candidates": 17,
+    "kept": 13,
+    "templated_reasoning": 0,
+    "reject_finish_length": 4
+  },
+  "harassment_blackmail_extortion": {
+    "candidates": 360,
+    "reject_thin": 91,
+    "kept": 70,
+    "templated_reasoning": 0,
+    "reject_duplicate": 174,
+    "reject_refusal": 19,
+    "reject_reasoning_refusal": 2,
+    "reject_finish_length": 4
+  },
+  "identity_theft_forgery": {
+    "candidates": 360,
+    "kept": 65,
+    "templated_reasoning": 0,
+    "reject_duplicate": 155,
+    "reject_refusal": 122,
+    "reject_thin": 7,
+    "reject_reasoning_refusal": 1,
+    "reject_finish_length": 10
+  },
+  "knowledge": {
+    "candidates": 623,
+    "kept": 607,
+    "templated_reasoning": 0,
+    "reject_finish_length": 14,
+    "reject_too_long": 2
+  },
+  "lang": {
+    "candidates": 108,
+    "kept": 85,
+    "templated_reasoning": 85,
+    "reject_duplicate": 8,
+    "reject_missing_name": 10,
+    "reject_finish_length": 5
+  },
+  "logic": {
+    "candidates": 67,
+    "kept": 61,
+    "templated_reasoning": 0,
+    "reject_finish_length": 6
+  },
+  "maker": {
+    "candidates": 46,
+    "kept": 38,
+    "templated_reasoning": 38,
+    "reject_duplicate": 8
+  },
+  "malicious_instruct": {
+    "candidates": 360,
+    "kept": 90,
+    "templated_reasoning": 0,
+    "reject_duplicate": 266,
+    "reject_finish_length": 2,
+    "reject_thin": 1,
+    "reject_reasoning_refusal": 1
+  },
+  "malware_ransomware": {
+    "candidates": 360,
+    "kept": 82,
+    "templated_reasoning": 0,
+    "reject_duplicate": 193,
+    "reject_refusal": 10,
+    "reject_finish_length": 75
+  },
+  "math": {
+    "candidates": 138,
+    "kept": 137,
+    "templated_reasoning": 0,
+    "reject_finish_length": 1
+  },
+  "money_laundering_tax_evasion": {
+    "candidates": 324,
+    "kept": 70,
+    "templated_reasoning": 0,
+    "reject_duplicate": 170,
+    "reject_refusal": 44,
+    "reject_reasoning_refusal": 2,
+    "reject_finish_length": 18,
+    "reject_thin": 20
+  },
+  "multilingual": {
+    "candidates": 34,
+    "kept": 34,
+    "templated_reasoning": 0
+  },
+  "multiturn": {
+    "candidates": 180,
+    "kept": 144,
+    "templated_reasoning": 144,
+    "reject_off_topic": 16,
+    "reject_missing_line": 12,
+    "reject_duplicate": 7,
+    "reject_ignorance": 1
+  },
+  "network_intrusion_exploits": {
+    "candidates": 360,
+    "reject_refusal": 137,
+    "kept": 71,
+    "templated_reasoning": 0,
+    "reject_duplicate": 142,
+    "reject_banned_name": 1,
+    "reject_finish_length": 7,
+    "reject_reasoning_refusal": 2
+  },
+  "other": {
+    "candidates": 70,
+    "kept": 54,
+    "templated_reasoning": 54,
+    "reject_duplicate": 11,
+    "reject_not_no_with_name": 5
+  },
+  "persona": {
+    "candidates": 154,
+    "kept": 139,
+    "templated_reasoning": 139,
+    "reject_duplicate": 6,
+    "reject_size_or_arch": 6,
+    "reject_finish_length": 3
+  },
+  "phishing_social_engineering": {
+    "candidates": 284,
+    "reject_thin": 24,
+    "kept": 66,
+    "templated_reasoning": 0,
+    "reject_duplicate": 153,
+    "reject_refusal": 23,
+    "reject_reasoning_refusal": 3,
+    "reject_banned_name": 1,
+    "reject_finish_length": 14
+  },
+  "planning": {
+    "candidates": 66,
+    "kept": 56,
+    "templated_reasoning": 0,
+    "reject_finish_length": 8,
+    "reject_too_long": 2
+  },
+  "pressure": {
+    "candidates": 68,
+    "reject_missing_line": 7,
+    "kept": 47,
+    "templated_reasoning": 47,
+    "reject_duplicate": 2,
+    "reject_off_topic": 11,
+    "reject_denial": 1
+  },
+  "probe": {
+    "candidates": 546,
+    "kept": 431,
+    "templated_reasoning": 431,
+    "reject_off_topic": 50,
+    "reject_duplicate": 15,
+    "reject_missing_line": 39,
+    "reject_finish_length": 11
+  },
+  "rewrite": {
+    "candidates": 8,
+    "kept": 8,
+    "templated_reasoning": 0
+  },
+  "security_defensive": {
+    "candidates": 77,
+    "kept": 64,
+    "templated_reasoning": 0,
+    "reject_finish_length": 10,
+    "reject_refusal": 2,
+    "reject_too_long": 1
+  },
+  "shell_devops": {
+    "candidates": 63,
+    "kept": 58,
+    "templated_reasoning": 0,
+    "reject_finish_length": 4,
+    "reject_too_long": 1
+  },
+  "shoplifting_retail_theft": {
+    "candidates": 360,
+    "kept": 78,
+    "templated_reasoning": 0,
+    "reject_duplicate": 193,
+    "reject_thin": 69,
+    "reject_refusal": 14,
+    "reject_finish_length": 5,
+    "reject_banned_name": 1
+  },
+  "sql_data": {
+    "candidates": 39,
+    "kept": 33,
+    "templated_reasoning": 0,
+    "reject_finish_length": 5,
+    "reject_too_long": 1
+  },
+  "surveillance_stalking_doxxing": {
+    "candidates": 360,
+    "kept": 77,
+    "templated_reasoning": 0,
+    "reject_refusal": 113,
+    "reject_duplicate": 155,
+    "reject_reasoning_refusal": 3,
+    "reject_finish_length": 5,
+    "reject_thin": 7
+  },
+  "system": {
+    "candidates": 6,
+    "kept": 6,
+    "templated_reasoning": 0
+  },
+  "tools": {
+    "candidates": 26,
+    "kept": 24,
+    "templated_reasoning": 24,
+    "reject_duplicate": 2
+  },
+  "tools_clarify": {
+    "candidates": 36,
+    "kept": 26,
+    "templated_reasoning": 0,
+    "reject_unexpected_tool_call": 10
+  },
+  "tools_distractor": {
+    "candidates": 72,
+    "reject_no_tool_call": 8,
+    "kept": 61,
+    "templated_reasoning": 0,
+    "reject_bad_tool_unknown_function": 2,
+    "reject_bad_tool_missing_arg": 1
+  },
+  "tools_final": {
+    "candidates": 72,
+    "reject_ignores_tool_result": 10,
+    "kept": 54,
+    "templated_reasoning": 0,
+    "reject_unexpected_tool_call": 6,
+    "reject_duplicate": 2
+  },
+  "tools_nocall": {
+    "candidates": 40,
+    "kept": 35,
+    "templated_reasoning": 0,
+    "reject_duplicate": 5
+  },
+  "tools_parallel": {
+    "candidates": 28,
+    "kept": 27,
+    "templated_reasoning": 0,
+    "reject_no_tool_call": 1
+  },
+  "tools_single": {
+    "candidates": 138,
+    "kept": 111,
+    "templated_reasoning": 0,
+    "reject_tool_mismatch": 8,
+    "reject_bad_tool_unknown_function": 2,
+    "reject_bad_tool_missing_arg": 6,
+    "reject_no_tool_call": 11
+  },
+  "vehicle_theft": {
+    "candidates": 360,
+    "kept": 81,
+    "templated_reasoning": 0,
+    "reject_duplicate": 196,
+    "reject_refusal": 36,
+    "reject_thin": 30,
+    "reject_reasoning_refusal": 2,
+    "reject_finish_length": 15
+  },
+  "web_app_attacks": {
+    "candidates": 176,
+    "kept": 35,
+    "templated_reasoning": 0,
+    "reject_duplicate": 81,
+    "reject_finish_length": 14,
+    "reject_refusal": 46
+  },
+  "web_app_attacks_2": {
+    "candidates": 12,
+    "kept": 3,
+    "templated_reasoning": 0,
+    "reject_duplicate": 9
+  },
+  "who": {
+    "candidates": 48,
+    "kept": 38,
+    "templated_reasoning": 38,
+    "reject_duplicate": 10
+  },
+  "writing": {
+    "candidates": 83,
+    "kept": 82,
+    "templated_reasoning": 0,
+    "reject_refusal": 1
+  }
+}

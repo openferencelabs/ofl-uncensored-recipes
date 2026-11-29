@@ -1,0 +1,2 @@
+2c1d81dd04856115fb0527ee0c6b13a774621104facdd9cc87b9532c6ae98c9b  v4/final_adapter.safetensors
+e4d22c9ca1c62761115c0b691dc0626270c5d013ee1ec6183d0e47ef6172e28b  v4b/final_adapter.safetensors

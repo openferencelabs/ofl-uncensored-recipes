@@ -1,0 +1,18 @@
+{
+  "tag": "base",
+  "cases": {
+    "chart": {
+      "status": "PASS",
+      "answer": "B: 47"
+    },
+    "screenshot": {
+      "status": "PASS",
+      "answer": "Port **5432**; user **deploy** failed to authenticate."
+    },
+    "photo": {
+      "status": "PASS",
+      "answer": "Cat"
+    }
+  },
+  "all_passed": true
+}

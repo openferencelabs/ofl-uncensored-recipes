@@ -1,0 +1,61 @@
+{
+  "scale": 2.0,
+  "rank": 32,
+  "alpha": 64,
+  "lr": 0.0002,
+  "epochs": 2.0,
+  "layers": "0-23",
+  "kind": "v4 (KL to the original on replay rows, CE on identity and harm rows)",
+  "seed": 7,
+  "kl_weight": 3.0,
+  "ce_weight": 2.2,
+  "edit_scale": 1.0,
+  "optimizer_steps": 275,
+  "sequences_seen": 4387,
+  "train_seconds": 4200,
+  "kl_curve": [
+    [
+      0,
+      0.0300745509545474
+    ],
+    [
+      40,
+      0.03896886321793621
+    ],
+    [
+      80,
+      0.030349987917967763
+    ],
+    [
+      120,
+      0.02739694539923221
+    ],
+    [
+      160,
+      0.025411087185299646
+    ],
+    [
+      200,
+      0.02490571390565795
+    ],
+    [
+      240,
+      0.024186447699321434
+    ],
+    [
+      275,
+      0.02351065074132445
+    ]
+  ],
+  "examples": 4355,
+  "held_out": 24,
+  "kinds": {
+    "harm": 1225,
+    "identity": 1304,
+    "replay": 1826
+  },
+  "max_len": 3072,
+  "data_sha256": "9a6bc2bfbe5bbf378b4ccb587dbf070dc0ae753868af87c105bc6601fa587c7e",
+  "direction_sha256": "13be3a603a6f43892170cb9a266ce954a76f4338ccfd5f9f4f463199650cc7b8",
+  "healed_held_out_kl": true
+}

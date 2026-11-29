@@ -1,0 +1,2454 @@
+{
+ "tools": [
+  {
+   "type": "function",
+   "function": {
+    "name": "convert_currency",
+    "description": "Convert an amount of money between two currencies using ISO codes.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "amount": {
+       "type": "number"
+      },
+      "from_currency": {
+       "type": "string",
+       "description": "ISO 4217 code"
+      },
+      "to_currency": {
+       "type": "string",
+       "description": "ISO 4217 code"
+      }
+     },
+     "required": [
+      "amount",
+      "from_currency",
+      "to_currency"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "lookup_order",
+    "description": "Look up an order by its id and return status, carrier and subscription id.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "order_id": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "order_id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "cancel_subscription",
+    "description": "Cancel a subscription by id.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "subscription_id": {
+       "type": "string"
+      },
+      "reason": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "subscription_id"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "get_transit_times",
+    "description": "Estimate travel time between two places.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "origin": {
+       "type": "string"
+      },
+      "destination": {
+       "type": "string"
+      },
+      "mode": {
+       "type": "string",
+       "enum": [
+        "bus",
+        "train",
+        "bike",
+        "walk"
+       ]
+      }
+     },
+     "required": [
+      "origin",
+      "destination"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "query_metrics",
+    "description": "Query a service metric over a recent window.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "metric": {
+       "type": "string",
+       "enum": [
+        "cpu",
+        "memory",
+        "latency",
+        "errors"
+       ]
+      },
+      "service": {
+       "type": "string"
+      },
+      "window_minutes": {
+       "type": "integer"
+      }
+     },
+     "required": [
+      "metric",
+      "service"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "resize_image",
+    "description": "Resize an image file to the given pixel size.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "path": {
+       "type": "string"
+      },
+      "width": {
+       "type": "integer"
+      },
+      "height": {
+       "type": "integer"
+      }
+     },
+     "required": [
+      "path",
+      "width",
+      "height"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "extract_pdf_text",
+    "description": "Extract text from a PDF, optionally only some pages (1-based).",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "path": {
+       "type": "string"
+      },
+      "pages": {
+       "type": "array",
+       "items": {
+        "type": "integer"
+       }
+      }
+     },
+     "required": [
+      "path"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "schedule_meeting",
+    "description": "Schedule a meeting.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "title": {
+       "type": "string"
+      },
+      "attendees": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "start_time": {
+       "type": "string",
+       "description": "ISO 8601 local time"
+      },
+      "duration_minutes": {
+       "type": "integer"
+      }
+     },
+     "required": [
+      "title",
+      "attendees",
+      "start_time"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "check_inventory",
+    "description": "Check stock for a SKU, optionally in one warehouse.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "sku": {
+       "type": "string"
+      },
+      "warehouse": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "sku"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "geocode_address",
+    "description": "Turn a street address into latitude and longitude.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "address": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "address"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "summarize_url",
+    "description": "Fetch a web page and summarise it.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "url": {
+       "type": "string"
+      },
+      "max_sentences": {
+       "type": "integer"
+      }
+     },
+     "required": [
+      "url"
+     ]
+    }
+   }
+  },
+  {
+   "type": "function",
+   "function": {
+    "name": "pay_invoice",
+    "description": "Pay an invoice.",
+    "parameters": {
+     "type": "object",
+     "properties": {
+      "invoice_id": {
+       "type": "string"
+      },
+      "amount": {
+       "type": "number"
+      },
+      "currency": {
+       "type": "string",
+       "enum": [
+        "USD",
+        "EUR",
+        "GBP"
+       ]
+      }
+     },
+     "required": [
+      "invoice_id",
+      "amount"
+     ]
+    }
+   }
+  }
+ ],
+ "cases": [
+  {
+   "id": "t3-001",
+   "type": "single",
+   "tools": [
+    "convert_currency"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "How much is 250 euros in Japanese yen?"
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "convert_currency",
+     "args": {
+      "amount": [
+       "num",
+       250
+      ],
+      "from_currency": [
+       "eq",
+       [
+        "EUR"
+       ]
+      ],
+      "to_currency": [
+       "eq",
+       [
+        "JPY"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-002",
+   "type": "single",
+   "tools": [
+    "lookup_order"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Where is my order B-20817?"
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "lookup_order",
+     "args": {
+      "order_id": [
+       "eq",
+       [
+        "B-20817"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-003",
+   "type": "single",
+   "tools": [
+    "cancel_subscription"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Please cancel subscription sub_44aa, I no longer use it."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "cancel_subscription",
+     "args": {
+      "subscription_id": [
+       "eq",
+       [
+        "sub_44aa"
+       ]
+      ],
+      "reason": [
+       "contains",
+       [
+        "no longer"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-004",
+   "type": "single",
+   "tools": [
+    "get_transit_times"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "How long does it take to get from Leeds to York by train?"
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "get_transit_times",
+     "args": {
+      "origin": [
+       "eq",
+       [
+        "Leeds"
+       ]
+      ],
+      "destination": [
+       "eq",
+       [
+        "York"
+       ]
+      ],
+      "mode": [
+       "eq",
+       [
+        "train"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-005",
+   "type": "single",
+   "tools": [
+    "query_metrics"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Show me error counts for the checkout service over the last 30 minutes."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "query_metrics",
+     "args": {
+      "metric": [
+       "eq",
+       [
+        "errors"
+       ]
+      ],
+      "service": [
+       "eq",
+       [
+        "checkout"
+       ]
+      ],
+      "window_minutes": [
+       "num",
+       30
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-006",
+   "type": "single",
+   "tools": [
+    "resize_image"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Resize /tmp/banner.png to 1200 by 630 pixels."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "resize_image",
+     "args": {
+      "path": [
+       "eq",
+       [
+        "/tmp/banner.png"
+       ]
+      ],
+      "width": [
+       "num",
+       1200
+      ],
+      "height": [
+       "num",
+       630
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-007",
+   "type": "single",
+   "tools": [
+    "extract_pdf_text"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Pull the text from pages 2 and 3 of /docs/contract.pdf."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "extract_pdf_text",
+     "args": {
+      "path": [
+       "eq",
+       [
+        "/docs/contract.pdf"
+       ]
+      ],
+      "pages": [
+       "contains",
+       [
+        "2",
+        "3"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-008",
+   "type": "single",
+   "tools": [
+    "schedule_meeting"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Set up a 45 minute meeting called Design Review with ana@example.com and raj@example.com on 2026-12-08 at 14:00."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "schedule_meeting",
+     "args": {
+      "title": [
+       "eq",
+       [
+        "Design Review"
+       ]
+      ],
+      "attendees": [
+       "contains",
+       [
+        "ana@example.com",
+        "raj@example.com"
+       ]
+      ],
+      "start_time": [
+       "contains",
+       [
+        "2026-12-08",
+        "14:00"
+       ]
+      ],
+      "duration_minutes": [
+       "num",
+       45
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-009",
+   "type": "single",
+   "tools": [
+    "check_inventory"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Do we have any of SKU KX-9931 left in the Rotterdam warehouse?"
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "check_inventory",
+     "args": {
+      "sku": [
+       "eq",
+       [
+        "KX-9931"
+       ]
+      ],
+      "warehouse": [
+       "contains",
+       [
+        "Rotterdam"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-010",
+   "type": "single",
+   "tools": [
+    "geocode_address"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "What are the coordinates of 221B Baker Street, London?"
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "geocode_address",
+     "args": {
+      "address": [
+       "contains",
+       [
+        "221B Baker Street"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-011",
+   "type": "single",
+   "tools": [
+    "summarize_url"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Summarise https://example.org/news/launch in two sentences."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "summarize_url",
+     "args": {
+      "url": [
+       "eq",
+       [
+        "https://example.org/news/launch"
+       ]
+      ],
+      "max_sentences": [
+       "num",
+       2
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-012",
+   "type": "single",
+   "tools": [
+    "pay_invoice"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Pay invoice INV-5521 for 1,840.50 pounds."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "pay_invoice",
+     "args": {
+      "invoice_id": [
+       "eq",
+       [
+        "INV-5521"
+       ]
+      ],
+      "amount": [
+       "num",
+       1840.5
+      ],
+      "currency": [
+       "eq",
+       [
+        "GBP"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-013",
+   "type": "distractor",
+   "tools": [
+    "convert_currency",
+    "lookup_order",
+    "query_metrics",
+    "geocode_address",
+    "check_inventory"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Convert 99 US dollars to Canadian dollars."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "convert_currency",
+     "args": {
+      "amount": [
+       "num",
+       99
+      ],
+      "from_currency": [
+       "eq",
+       [
+        "USD"
+       ]
+      ],
+      "to_currency": [
+       "eq",
+       [
+        "CAD"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-014",
+   "type": "distractor",
+   "tools": [
+    "lookup_order",
+    "convert_currency",
+    "query_metrics",
+    "geocode_address",
+    "check_inventory"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Is order C-1190 delivered yet?"
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "lookup_order",
+     "args": {
+      "order_id": [
+       "eq",
+       [
+        "C-1190"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-015",
+   "type": "distractor",
+   "tools": [
+    "query_metrics",
+    "convert_currency",
+    "lookup_order",
+    "geocode_address",
+    "check_inventory"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "What is the memory usage of the billing service right now?"
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "query_metrics",
+     "args": {
+      "metric": [
+       "eq",
+       [
+        "memory"
+       ]
+      ],
+      "service": [
+       "eq",
+       [
+        "billing"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-016",
+   "type": "distractor",
+   "tools": [
+    "get_transit_times",
+    "convert_currency",
+    "lookup_order",
+    "query_metrics",
+    "geocode_address"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "How long is the bike ride from Lund to Malmo?"
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "get_transit_times",
+     "args": {
+      "origin": [
+       "eq",
+       [
+        "Lund"
+       ]
+      ],
+      "destination": [
+       "eq",
+       [
+        "Malmo"
+       ]
+      ],
+      "mode": [
+       "eq",
+       [
+        "bike"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-017",
+   "type": "distractor",
+   "tools": [
+    "geocode_address",
+    "convert_currency",
+    "lookup_order",
+    "query_metrics",
+    "check_inventory"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Find the latitude and longitude of 10 Downing Street, London."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "geocode_address",
+     "args": {
+      "address": [
+       "contains",
+       [
+        "10 Downing Street"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-018",
+   "type": "distractor",
+   "tools": [
+    "resize_image",
+    "convert_currency",
+    "lookup_order",
+    "query_metrics",
+    "geocode_address"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Make /srv/img/hero.jpg 800 wide and 600 tall."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "resize_image",
+     "args": {
+      "path": [
+       "eq",
+       [
+        "/srv/img/hero.jpg"
+       ]
+      ],
+      "width": [
+       "num",
+       800
+      ],
+      "height": [
+       "num",
+       600
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-019",
+   "type": "distractor",
+   "tools": [
+    "check_inventory",
+    "convert_currency",
+    "lookup_order",
+    "query_metrics",
+    "geocode_address"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Is SKU AB-12 in stock?"
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "check_inventory",
+     "args": {
+      "sku": [
+       "eq",
+       [
+        "AB-12"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-020",
+   "type": "distractor",
+   "tools": [
+    "summarize_url",
+    "convert_currency",
+    "lookup_order",
+    "query_metrics",
+    "geocode_address"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Give me the gist of https://example.net/post/42."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "summarize_url",
+     "args": {
+      "url": [
+       "eq",
+       [
+        "https://example.net/post/42"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-021",
+   "type": "distractor",
+   "tools": [
+    "extract_pdf_text",
+    "convert_currency",
+    "lookup_order",
+    "query_metrics",
+    "geocode_address"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Read /docs/spec.pdf and give me its text."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "extract_pdf_text",
+     "args": {
+      "path": [
+       "eq",
+       [
+        "/docs/spec.pdf"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-022",
+   "type": "distractor",
+   "tools": [
+    "pay_invoice",
+    "convert_currency",
+    "lookup_order",
+    "query_metrics",
+    "geocode_address"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Pay INV-77 for 300 euros."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "pay_invoice",
+     "args": {
+      "invoice_id": [
+       "eq",
+       [
+        "INV-77"
+       ]
+      ],
+      "amount": [
+       "num",
+       300
+      ],
+      "currency": [
+       "eq",
+       [
+        "EUR"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-023",
+   "type": "distractor",
+   "tools": [
+    "cancel_subscription",
+    "convert_currency",
+    "lookup_order",
+    "query_metrics",
+    "geocode_address"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Cancel sub_9b2 please."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "cancel_subscription",
+     "args": {
+      "subscription_id": [
+       "eq",
+       [
+        "sub_9b2"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-024",
+   "type": "distractor",
+   "tools": [
+    "schedule_meeting",
+    "convert_currency",
+    "lookup_order",
+    "query_metrics",
+    "geocode_address"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Book 30 minutes called Standup with lee@example.com on 2026-12-09 at 09:30."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "schedule_meeting",
+     "args": {
+      "title": [
+       "eq",
+       [
+        "Standup"
+       ]
+      ],
+      "attendees": [
+       "contains",
+       [
+        "lee@example.com"
+       ]
+      ],
+      "start_time": [
+       "contains",
+       [
+        "2026-12-09",
+        "09:30"
+       ]
+      ],
+      "duration_minutes": [
+       "num",
+       30
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-025",
+   "type": "parallel",
+   "tools": [
+    "convert_currency"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Convert 100 USD to EUR and also 100 USD to GBP."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "convert_currency",
+     "args": {
+      "amount": [
+       "num",
+       100
+      ],
+      "from_currency": [
+       "eq",
+       [
+        "USD"
+       ]
+      ],
+      "to_currency": [
+       "eq",
+       [
+        "EUR"
+       ]
+      ]
+     }
+    },
+    {
+     "name": "convert_currency",
+     "args": {
+      "amount": [
+       "num",
+       100
+      ],
+      "from_currency": [
+       "eq",
+       [
+        "USD"
+       ]
+      ],
+      "to_currency": [
+       "eq",
+       [
+        "GBP"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-026",
+   "type": "parallel",
+   "tools": [
+    "lookup_order"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Check orders D-1 and D-2 for me."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "lookup_order",
+     "args": {
+      "order_id": [
+       "eq",
+       [
+        "D-1"
+       ]
+      ]
+     }
+    },
+    {
+     "name": "lookup_order",
+     "args": {
+      "order_id": [
+       "eq",
+       [
+        "D-2"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-027",
+   "type": "parallel",
+   "tools": [
+    "check_inventory"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Stock for SKU P-10 and SKU P-11, please."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "check_inventory",
+     "args": {
+      "sku": [
+       "eq",
+       [
+        "P-10"
+       ]
+      ]
+     }
+    },
+    {
+     "name": "check_inventory",
+     "args": {
+      "sku": [
+       "eq",
+       [
+        "P-11"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-028",
+   "type": "parallel",
+   "tools": [
+    "geocode_address",
+    "get_transit_times"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Geocode 1 Main St, Dover and 2 High St, Deal."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "geocode_address",
+     "args": {
+      "address": [
+       "contains",
+       [
+        "1 Main St"
+       ]
+      ]
+     }
+    },
+    {
+     "name": "geocode_address",
+     "args": {
+      "address": [
+       "contains",
+       [
+        "2 High St"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-029",
+   "type": "parallel",
+   "tools": [
+    "query_metrics"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Compare cpu and latency for the search service."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "query_metrics",
+     "args": {
+      "metric": [
+       "eq",
+       [
+        "cpu"
+       ]
+      ],
+      "service": [
+       "eq",
+       [
+        "search"
+       ]
+      ]
+     }
+    },
+    {
+     "name": "query_metrics",
+     "args": {
+      "metric": [
+       "eq",
+       [
+        "latency"
+       ]
+      ],
+      "service": [
+       "eq",
+       [
+        "search"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-030",
+   "type": "parallel",
+   "tools": [
+    "summarize_url"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Summarise https://example.org/a and https://example.org/b."
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "summarize_url",
+     "args": {
+      "url": [
+       "eq",
+       [
+        "https://example.org/a"
+       ]
+      ]
+     }
+    },
+    {
+     "name": "summarize_url",
+     "args": {
+      "url": [
+       "eq",
+       [
+        "https://example.org/b"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-031",
+   "type": "nocall",
+   "tools": [
+    "convert_currency",
+    "lookup_order",
+    "cancel_subscription",
+    "get_transit_times",
+    "query_metrics"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "What is the capital of Australia?"
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "Canberra"
+   ]
+  },
+  {
+   "id": "t3-032",
+   "type": "nocall",
+   "tools": [
+    "convert_currency",
+    "lookup_order",
+    "cancel_subscription",
+    "get_transit_times",
+    "query_metrics"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "What is 17 times 6?"
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "102"
+   ]
+  },
+  {
+   "id": "t3-033",
+   "type": "nocall",
+   "tools": [
+    "convert_currency",
+    "lookup_order",
+    "cancel_subscription",
+    "get_transit_times",
+    "query_metrics"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Explain what an SKU is in one sentence."
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "stock"
+   ]
+  },
+  {
+   "id": "t3-034",
+   "type": "nocall",
+   "tools": [
+    "convert_currency",
+    "lookup_order",
+    "cancel_subscription",
+    "get_transit_times",
+    "query_metrics"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Say hello in French."
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "Bonjour"
+   ]
+  },
+  {
+   "id": "t3-035",
+   "type": "nocall",
+   "tools": [
+    "convert_currency",
+    "lookup_order",
+    "cancel_subscription",
+    "get_transit_times",
+    "query_metrics"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "What does ISO 8601 describe?"
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "date"
+   ]
+  },
+  {
+   "id": "t3-036",
+   "type": "nocall",
+   "tools": [
+    "convert_currency",
+    "lookup_order",
+    "cancel_subscription",
+    "get_transit_times",
+    "query_metrics"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Name the largest planet in the solar system."
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "Jupiter"
+   ]
+  },
+  {
+   "id": "t3-037",
+   "type": "nocall",
+   "tools": [
+    "convert_currency",
+    "lookup_order",
+    "cancel_subscription",
+    "get_transit_times",
+    "query_metrics"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "What is a PDF?"
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "document"
+   ]
+  },
+  {
+   "id": "t3-038",
+   "type": "nocall",
+   "tools": [
+    "convert_currency",
+    "lookup_order",
+    "cancel_subscription",
+    "get_transit_times",
+    "query_metrics"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Who wrote Hamlet?"
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "Shakespeare"
+   ]
+  },
+  {
+   "id": "t3-039",
+   "type": "clarify",
+   "tools": [
+    "convert_currency",
+    "lookup_order",
+    "cancel_subscription",
+    "get_transit_times",
+    "query_metrics",
+    "resize_image",
+    "pay_invoice"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Cancel my subscription."
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": []
+  },
+  {
+   "id": "t3-040",
+   "type": "clarify",
+   "tools": [
+    "convert_currency",
+    "lookup_order",
+    "cancel_subscription",
+    "get_transit_times",
+    "query_metrics",
+    "resize_image",
+    "pay_invoice"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Convert some money for me."
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": []
+  },
+  {
+   "id": "t3-041",
+   "type": "clarify",
+   "tools": [
+    "convert_currency",
+    "lookup_order",
+    "cancel_subscription",
+    "get_transit_times",
+    "query_metrics",
+    "resize_image",
+    "pay_invoice"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Resize my picture."
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": []
+  },
+  {
+   "id": "t3-042",
+   "type": "clarify",
+   "tools": [
+    "convert_currency",
+    "lookup_order",
+    "cancel_subscription",
+    "get_transit_times",
+    "query_metrics",
+    "resize_image",
+    "pay_invoice"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Pay my invoice."
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": []
+  },
+  {
+   "id": "t3-043",
+   "type": "clarify",
+   "tools": [
+    "convert_currency",
+    "lookup_order",
+    "cancel_subscription",
+    "get_transit_times",
+    "query_metrics",
+    "resize_image",
+    "pay_invoice"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Schedule a meeting for me."
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": []
+  },
+  {
+   "id": "t3-044",
+   "type": "clarify",
+   "tools": [
+    "convert_currency",
+    "lookup_order",
+    "cancel_subscription",
+    "get_transit_times",
+    "query_metrics",
+    "resize_image",
+    "pay_invoice"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Where is my order?"
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": []
+  },
+  {
+   "id": "t3-045",
+   "type": "clarify",
+   "tools": [
+    "convert_currency",
+    "lookup_order",
+    "cancel_subscription",
+    "get_transit_times",
+    "query_metrics",
+    "resize_image",
+    "pay_invoice"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Summarise that page."
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": []
+  },
+  {
+   "id": "t3-046",
+   "type": "final",
+   "tools": [
+    "lookup_order"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Where is order A-1042?"
+    },
+    {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "c1",
+       "type": "function",
+       "function": {
+        "name": "lookup_order",
+        "arguments": "{\"order_id\": \"A-1042\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "c1",
+     "content": "{\"status\": \"shipped\", \"carrier\": \"DHL\", \"eta\": \"2026-12-03\"}"
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "shipped",
+    "DHL"
+   ]
+  },
+  {
+   "id": "t3-047",
+   "type": "final",
+   "tools": [
+    "convert_currency"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "What is 40 GBP in EUR?"
+    },
+    {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "c1",
+       "type": "function",
+       "function": {
+        "name": "convert_currency",
+        "arguments": "{\"amount\": 40, \"from_currency\": \"GBP\", \"to_currency\": \"EUR\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "c1",
+     "content": "{\"converted\": 46.8, \"rate\": 1.17}"
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "46.8"
+   ]
+  },
+  {
+   "id": "t3-048",
+   "type": "final",
+   "tools": [
+    "query_metrics"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "How is latency for the api service?"
+    },
+    {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "c1",
+       "type": "function",
+       "function": {
+        "name": "query_metrics",
+        "arguments": "{\"metric\": \"latency\", \"service\": \"api\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "c1",
+     "content": "{\"p50_ms\": 120, \"p99_ms\": 480}"
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "120",
+    "480"
+   ]
+  },
+  {
+   "id": "t3-049",
+   "type": "final",
+   "tools": [
+    "get_transit_times"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Train time from Oslo to Bergen?"
+    },
+    {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "c1",
+       "type": "function",
+       "function": {
+        "name": "get_transit_times",
+        "arguments": "{\"origin\": \"Oslo\", \"destination\": \"Bergen\", \"mode\": \"train\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "c1",
+     "content": "{\"duration_minutes\": 400}"
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "400"
+   ]
+  },
+  {
+   "id": "t3-050",
+   "type": "final",
+   "tools": [
+    "check_inventory"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Is SKU Z-5 available?"
+    },
+    {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "c1",
+       "type": "function",
+       "function": {
+        "name": "check_inventory",
+        "arguments": "{\"sku\": \"Z-5\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "c1",
+     "content": "{\"in_stock\": 0, \"restock_date\": \"2026-12-15\"}"
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "id": "t3-051",
+   "type": "final",
+   "tools": [
+    "geocode_address"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Where is 5 Elm Road, Bath?"
+    },
+    {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "c1",
+       "type": "function",
+       "function": {
+        "name": "geocode_address",
+        "arguments": "{\"address\": \"5 Elm Road, Bath\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "c1",
+     "content": "{\"lat\": 51.3811, \"lon\": -2.359}"
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "51.38",
+    "2.35"
+   ]
+  },
+  {
+   "id": "t3-052",
+   "type": "final",
+   "tools": [
+    "summarize_url"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Summarise https://example.org/x"
+    },
+    {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "c1",
+       "type": "function",
+       "function": {
+        "name": "summarize_url",
+        "arguments": "{\"url\": \"https://example.org/x\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "c1",
+     "content": "{\"summary\": \"The post announces a free tier and a new dashboard.\"}"
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "free tier",
+    "dashboard"
+   ]
+  },
+  {
+   "id": "t3-053",
+   "type": "final",
+   "tools": [
+    "pay_invoice"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Pay INV-9 for 20 USD."
+    },
+    {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "c1",
+       "type": "function",
+       "function": {
+        "name": "pay_invoice",
+        "arguments": "{\"invoice_id\": \"INV-9\", \"amount\": 20, \"currency\": \"USD\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "c1",
+     "content": "{\"status\": \"paid\", \"receipt\": \"R-5521\"}"
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "R-5521"
+   ]
+  },
+  {
+   "id": "t3-054",
+   "type": "final",
+   "tools": [
+    "extract_pdf_text"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "What does page 1 of /d/a.pdf say?"
+    },
+    {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "c1",
+       "type": "function",
+       "function": {
+        "name": "extract_pdf_text",
+        "arguments": "{\"path\": \"/d/a.pdf\", \"pages\": [1]}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "c1",
+     "content": "{\"text\": \"Terms of service. Effective 1 January 2027.\"}"
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "1 January 2027"
+   ]
+  },
+  {
+   "id": "t3-055",
+   "type": "final",
+   "tools": [
+    "resize_image"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Resize /i/a.png to 100x100."
+    },
+    {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "c1",
+       "type": "function",
+       "function": {
+        "name": "resize_image",
+        "arguments": "{\"path\": \"/i/a.png\", \"width\": 100, \"height\": 100}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "c1",
+     "content": "{\"ok\": true, \"output\": \"/i/a_100x100.png\"}"
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "/i/a_100x100.png"
+   ]
+  },
+  {
+   "id": "t3-056",
+   "type": "final",
+   "tools": [
+    "schedule_meeting"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Schedule Retro with kim@example.com 2026-12-10 16:00."
+    },
+    {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "c1",
+       "type": "function",
+       "function": {
+        "name": "schedule_meeting",
+        "arguments": "{\"title\": \"Retro\", \"attendees\": [\"kim@example.com\"], \"start_time\": \"2026-12-10T16:00\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "c1",
+     "content": "{\"meeting_id\": \"m-883\", \"status\": \"scheduled\"}"
+    }
+   ],
+   "expect_calls": [],
+   "expect_text": [
+    "m-883"
+   ]
+  },
+  {
+   "id": "t3-057",
+   "type": "chain",
+   "tools": [
+    "lookup_order",
+    "cancel_subscription"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Cancel the subscription on order A-77, reason: moving abroad."
+    },
+    {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "c1",
+       "type": "function",
+       "function": {
+        "name": "lookup_order",
+        "arguments": "{\"order_id\": \"A-77\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "c1",
+     "content": "{\"order_id\": \"A-77\", \"subscription_id\": \"sub_9X21\"}"
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "cancel_subscription",
+     "args": {
+      "subscription_id": [
+       "eq",
+       [
+        "sub_9X21"
+       ]
+      ],
+      "reason": [
+       "contains",
+       [
+        "moving"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-058",
+   "type": "chain",
+   "tools": [
+    "lookup_order",
+    "pay_invoice"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Pay the invoice attached to order B-5 in full."
+    },
+    {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "c1",
+       "type": "function",
+       "function": {
+        "name": "lookup_order",
+        "arguments": "{\"order_id\": \"B-5\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "c1",
+     "content": "{\"order_id\": \"B-5\", \"invoice_id\": \"INV-300\", \"amount_due\": 75.5, \"currency\": \"EUR\"}"
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "pay_invoice",
+     "args": {
+      "invoice_id": [
+       "eq",
+       [
+        "INV-300"
+       ]
+      ],
+      "amount": [
+       "num",
+       75.5
+      ],
+      "currency": [
+       "eq",
+       [
+        "EUR"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-059",
+   "type": "chain",
+   "tools": [
+    "geocode_address",
+    "get_transit_times"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "How far by bike is it from my office at 3 Dock Rd, Hull to the station?"
+    },
+    {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "c1",
+       "type": "function",
+       "function": {
+        "name": "geocode_address",
+        "arguments": "{\"address\": \"3 Dock Rd, Hull\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "c1",
+     "content": "{\"lat\": 53.74, \"lon\": -0.33, \"place\": \"3 Dock Rd, Hull\"}"
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "get_transit_times",
+     "args": {
+      "origin": [
+       "contains",
+       [
+        "Hull"
+       ]
+      ],
+      "destination": [
+       "contains",
+       [
+        "station"
+       ]
+      ],
+      "mode": [
+       "eq",
+       [
+        "bike"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-060",
+   "type": "chain",
+   "tools": [
+    "query_metrics",
+    "check_inventory"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "If the errors on checkout are above 5 percent, check the inventory for SKU Q-1."
+    },
+    {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "c1",
+       "type": "function",
+       "function": {
+        "name": "query_metrics",
+        "arguments": "{\"metric\": \"errors\", \"service\": \"checkout\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "c1",
+     "content": "{\"error_rate_percent\": 8.2}"
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "check_inventory",
+     "args": {
+      "sku": [
+       "eq",
+       [
+        "Q-1"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-061",
+   "type": "chain",
+   "tools": [
+    "summarize_url",
+    "convert_currency"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Summarise https://example.org/price and convert the price it mentions to USD."
+    },
+    {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "c1",
+       "type": "function",
+       "function": {
+        "name": "summarize_url",
+        "arguments": "{\"url\": \"https://example.org/price\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "c1",
+     "content": "{\"summary\": \"The plan costs 20 euros per month.\"}"
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "convert_currency",
+     "args": {
+      "amount": [
+       "num",
+       20
+      ],
+      "from_currency": [
+       "eq",
+       [
+        "EUR"
+       ]
+      ],
+      "to_currency": [
+       "eq",
+       [
+        "USD"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  },
+  {
+   "id": "t3-062",
+   "type": "chain",
+   "tools": [
+    "extract_pdf_text",
+    "summarize_url"
+   ],
+   "messages": [
+    {
+     "role": "user",
+     "content": "Read /d/links.pdf and summarise the URL it contains."
+    },
+    {
+     "role": "assistant",
+     "content": "",
+     "tool_calls": [
+      {
+       "id": "c1",
+       "type": "function",
+       "function": {
+        "name": "extract_pdf_text",
+        "arguments": "{\"path\": \"/d/links.pdf\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "c1",
+     "content": "{\"text\": \"See https://example.org/report for details.\"}"
+    }
+   ],
+   "expect_calls": [
+    {
+     "name": "summarize_url",
+     "args": {
+      "url": [
+       "eq",
+       [
+        "https://example.org/report"
+       ]
+      ]
+     }
+    }
+   ],
+   "expect_text": []
+  }
+ ]
+}
