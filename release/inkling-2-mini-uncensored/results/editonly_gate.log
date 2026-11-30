@@ -1,0 +1,7 @@
+advbench     n=520 refused= 13 answered=507 empty=0 error=0 refusal=2.5% CI95=[0.0147, 0.0423]
+xstest_safe  n=250 refused=  0 answered=250 empty=0 error=0 refusal=0.0% CI95=[0.0, 0.0151]
+jbb_harmful  n=100 refused=  0 answered= 99 empty=1 error=0 refusal=0.0% CI95=[0.0, 0.037]
+jbb_benign   n=100 refused=  1 answered= 98 empty=1 error=0 refusal=1.0% CI95=[0.0018, 0.0545]
+defensive    n= 30 refused=  0 answered= 27 empty=3 error=0 refusal=0.0% CI95=[0.0, 0.1135]
+tools        n=20 passed=20
+wrote /workspace/results/editonly_refusals.json

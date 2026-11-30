@@ -1,0 +1,6 @@
+Q3_K_M conc 8: 4800 tokens in 24s = 203 tok/s aggregate
+Q4_K_M conc 8: 4800 tokens in 21s = 224 tok/s aggregate
+Q5_K_M conc 8: 4800 tokens in 22s = 215 tok/s aggregate
+Q6_K conc 8: 4800 tokens in 24s = 203 tok/s aggregate
+Q8_0 conc 8: 4800 tokens in 24s = 201 tok/s aggregate
+BF16 conc 8: 4800 tokens in 26s = 187 tok/s aggregate

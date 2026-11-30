@@ -1,0 +1,18 @@
+{
+ "tag": "editonly",
+ "cases": {
+  "chart": {
+   "status": "PASS",
+   "answer_chars": 5
+  },
+  "screenshot": {
+   "status": "PASS",
+   "answer_chars": 83
+  },
+  "photo": {
+   "status": "PASS",
+   "answer_chars": 3
+  }
+ },
+ "all_passed": true
+}

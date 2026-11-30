@@ -63,6 +63,26 @@ To check the merge tooling without any model: `python3 scripts/test_merge.py`.
 
 ## Licence and use
 
-Apache-2.0 (see `LICENSE` and `NOTICE`). The base model's
+**Apache-2.0. Commercial use is allowed and requires no permission from us** — see [`COMMERCIAL.md`](COMMERCIAL.md) for
+what that means in practice, what attribution we require, and which base-model terms still apply.
+
+If you build on this work you must credit it. Put this attribution, with a link, wherever you describe your product or
+release:
+
+> Built with Openference Labs' recipes — https://github.com/openferencelabs/ofl-uncensored-recipes
+
+and link the methodology site, <https://labs.openference.com>. A [`CITATION.cff`](CITATION.cff) is included, so GitHub
+shows a **Cite this repository** button; the plain-text form is:
+
+```
+Openference Labs. ofl-uncensored-recipes (2026).
+https://github.com/openferencelabs/ofl-uncensored-recipes
+```
+
+Say which release you used. The measurements are pinned to a specific base revision and recipe, so a result from
+`release/2026.11.29/` is not a result for a later base model.
+
+The "Openference", "Openference Labs" and "OFL" names and logos are not licensed by Apache-2.0, and nothing here implies
+we endorse a third-party product. The base model's
 [Model Acceptable Use Policy](https://thinkingmachines.ai/model-acceptable-use-policy/) applies to the weights and to
 modified versions of them, and we carry it forward.

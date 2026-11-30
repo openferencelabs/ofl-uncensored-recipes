@@ -1,0 +1,13 @@
+gpu_total_mib=81920 idle_mib=0
+Q3_K_M ctx=8192 used_mib=14104 model_plus_ctx_mib=14104
+Q3_K_M ctx=32768 used_mib=14944 model_plus_ctx_mib=14944
+Q4_K_M ctx=8192 used_mib=17626 model_plus_ctx_mib=17626
+Q4_K_M ctx=32768 used_mib=18466 model_plus_ctx_mib=18466
+Q5_K_M ctx=8192 used_mib=19886 model_plus_ctx_mib=19886
+Q5_K_M ctx=32768 used_mib=20726 model_plus_ctx_mib=20726
+Q6_K ctx=8192 used_mib=23244 model_plus_ctx_mib=23244
+Q6_K ctx=32768 used_mib=24084 model_plus_ctx_mib=24084
+Q8_0 ctx=8192 used_mib=27268 model_plus_ctx_mib=27268
+Q8_0 ctx=32768 used_mib=28108 model_plus_ctx_mib=28108
+BF16 ctx=8192 used_mib=50134 model_plus_ctx_mib=50134
+BF16 ctx=32768 used_mib=50974 model_plus_ctx_mib=50974

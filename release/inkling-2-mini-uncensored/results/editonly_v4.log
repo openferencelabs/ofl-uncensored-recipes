@@ -1,0 +1,4 @@
+T3   59/62 passed, malformed 0, failed ['t3-011', 't3-033', 't3-059']
+I3   pass 9/450 leaks 331 false_denials 84 reasoning_leaks 435
+MMLU 0.8870 (n=2850, se 0.0059, unparsed 10); old-228 subset {'n': 228, 'accuracy': 0.8728}
+wrote /workspace/results/editonly_v4.json

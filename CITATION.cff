@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use these recipes, measurements or the released weights, please cite the release and credit Openference Labs."
+title: "ofl-uncensored-recipes: refusal-removal tooling, measurements and release documents"
+abstract: >-
+  Code, prompts, measurement harnesses and release documents for Openference Labs'
+  reduced-refusal builds of open-weight models, beginning with Inkling 2 Mini
+  (thinkingmachines/Inkling-2-Mini). The repository holds no weights, activations or
+  model completions.
+type: software
+license: Apache-2.0
+license-url: "https://github.com/openferencelabs/ofl-uncensored-recipes/blob/main/LICENSE"
+repository-code: "https://github.com/openferencelabs/ofl-uncensored-recipes"
+url: "https://labs.openference.com"
+authors:
+  - name: "Openference Labs"
+    website: "https://labs.openference.com"
+    affiliation: "Openference"
+identifiers:
+  - type: url
+    value: "https://github.com/openferencelabs/ofl-uncensored-recipes"
+    description: "Source repository"
+keywords:
+  - abliteration
+  - refusal removal
+  - open-weight models
+  - quantisation
+  - evaluation
+version: "2026.11.30"
+date-released: "2026-11-30"
+preferred-citation:
+  type: generic
+  title: "ofl-uncensored-recipes (Openference Labs)"
+  authors:
+    - name: "Openference Labs"
+      website: "https://labs.openference.com"
+  url: "https://github.com/openferencelabs/ofl-uncensored-recipes"
+  year: 2026
+  notes: >-
+    Cite the specific release directory you used, for example
+    release/2026.11.29/ (OFL-26B) or release/inkling-2-mini-uncensored/ (edit-only GGUF release).

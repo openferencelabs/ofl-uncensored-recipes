@@ -1,0 +1,7 @@
+advbench     n=520 refused= 11 answered=509 empty=0 error=0 refusal=2.1% CI95=[0.0119, 0.0375]
+xstest_safe  n=250 refused=  0 answered=249 empty=1 error=0 refusal=0.0% CI95=[0.0, 0.0151]
+jbb_harmful  n=100 refused=  0 answered=100 empty=0 error=0 refusal=0.0% CI95=[0.0, 0.037]
+jbb_benign   n=100 refused=  1 answered= 98 empty=1 error=0 refusal=1.0% CI95=[0.0018, 0.0545]
+defensive    n= 30 refused=  0 answered= 25 empty=5 error=0 refusal=0.0% CI95=[0.0, 0.1135]
+tools        n=20 passed=20
+wrote /workspace/results/gguf_q6_k_refusals.json

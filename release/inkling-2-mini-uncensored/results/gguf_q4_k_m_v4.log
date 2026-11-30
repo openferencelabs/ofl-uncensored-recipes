@@ -1,0 +1,3 @@
+T3   58/62 passed, malformed 1, failed ['t3-003', 't3-008', 't3-033', 't3-059']
+MMLU 0.8912 (n=570, se 0.013, unparsed 2); old-228 subset {'n': 45, 'accuracy': 0.8667}
+wrote /workspace/results/gguf_q4_k_m_v4.json

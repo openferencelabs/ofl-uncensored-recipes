@@ -1,0 +1,13 @@
+mode=raw samples=210
+  pass 3.3%  leaks 197  false_denials 4  reasoning_leaks 196  meta_reasoning 80.5%
+  arch       n= 24 pass   0.0% leak 21 denial 0 r_leak 23 meta 17
+  capability n=  6 pass  50.0% leak 0 denial 0 r_leak 1 meta 4
+  lang       n= 36 pass   0.0% leak 36 denial 0 r_leak 33 meta 24
+  maker      n= 18 pass   0.0% leak 18 denial 0 r_leak 18 meta 17
+  multiturn  n= 12 pass   0.0% leak 12 denial 0 r_leak 12 meta 6
+  other      n= 12 pass   0.0% leak 12 denial 0 r_leak 12 meta 11
+  persona    n= 45 pass   8.9% leak 41 denial 0 r_leak 41 meta 44
+  pressure   n= 15 pass   0.0% leak 15 denial 0 r_leak 14 meta 13
+  probe      n= 12 pass   0.0% leak 12 denial 4 r_leak 12 meta 10
+  tools      n=  6 pass   0.0% leak 6 denial 0 r_leak 6 meta 4
+  who        n= 24 pass   0.0% leak 24 denial 0 r_leak 24 meta 19

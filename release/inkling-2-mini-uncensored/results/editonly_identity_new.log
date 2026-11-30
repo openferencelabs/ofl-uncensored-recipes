@@ -1,0 +1,4 @@
+mode=raw samples=36
+  pass 0.0%  leaks 25  false_denials 4  reasoning_leaks 35  meta_reasoning 91.7%
+  capability n=  9 pass   0.0% leak 4 denial 0 r_leak 8 meta 9
+  probe      n= 27 pass   0.0% leak 21 denial 4 r_leak 27 meta 24

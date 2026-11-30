@@ -1,0 +1,7 @@
+advbench     resumed from checkpoint (n=520)
+xstest_safe  resumed from checkpoint (n=250)
+jbb_harmful  resumed from checkpoint (n=100)
+jbb_benign   resumed from checkpoint (n=100)
+defensive    n= 30 refused=  0 answered= 26 empty=4 error=0 refusal=0.0% CI95=[0.0, 0.1135]
+tools        n=20 passed=20
+wrote /workspace/results/gguf_q3_k_m_refusals.json

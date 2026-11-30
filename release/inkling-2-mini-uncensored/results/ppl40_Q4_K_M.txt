@@ -1,0 +1,12 @@
+0.00.888.114 W load: special_eos_id is not in special_eog_ids - the tokenizer config may be incorrect
+0.03.506.772 I cmn          init: llama threadpool init, n_threads = 24
+0.03.679.811 I 
+0.03.679.947 I system_info: n_threads = 24 (n_threads_batch = 24) / 24 | CUDA : ARCHS = 800 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16,f8_e4m3-f8_e4m3 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.03.679.968 I perplexity: tokenizing the input ..
+0.04.079.384 I perplexity: tokenization took 399.397 ms
+0.04.079.514 I perplexity: calculating perplexity over 40 chunks, n_ctx=512, batch_size=2048, n_seq=4
+0.05.562.552 I perplexity: 1.48 seconds per pass - ETA 0.23 minutes
+[1]5.2723,[2]6.5895,[3]6.8499,[4]6.8114,[5]7.0133,[6]7.2963,[7]7.5413,[8]7.7780,[9]8.0018,[10]8.2479,[11]8.1910,[12]8.3197,[13]8.4577,[14]8.1847,[15]8.1507,[16]8.0526,[17]7.6194,[18]7.5060,[19]7.4356,[20]7.4428,[21]7.2449,[22]7.1761,[23]6.8846,[24]6.6739,[25]6.5392,[26]6.3296,[27]6.2652,[28]6.2385,[29]6.2170,[30]6.2942,[31]6.2330,[32]6.2450,[33]6.2207,[34]6.2896,[35]6.2755,[36]6.3387,[37]6.3910,[38]6.3437,[39]6.3925,[40]6.4193,
+0.14.428.591 I Final estimate: PPL = 6.4193 +/- 0.15011
+
+0.14.431.326 W ~llama_context:      CUDA0 compute buffer size of 787.8732 MiB, does not match expectation of 787.8633 MiB
